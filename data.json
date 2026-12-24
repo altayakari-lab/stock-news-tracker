@@ -1,74 +1,98 @@
 {
-  "generated_at": "2026-12-23T12:47:18.959124+00:00",
-  "hero_summary": "Today, chip stocks are facing headwinds as new export restrictions passed Congress, impacting companies like Nvidia, though some see a potential buying opportunity. Meanwhile, central banks in Japan and the Eurozone are raising interest rates to combat rising inflation, signaling a potentially prolonged period of higher borrowing costs. In other news, major banks are investing in India's growing economy, while concerns linger over China's economic outlook due to low bond yields.",
+  "generated_at": "2026-12-24T12:52:53.864143+00:00",
+  "hero_summary": "US stocks are showing optimism with a potential trade truce between the US and China, and the Yuan is gaining as a result. However, core inflation in the US has hit a three-year high, causing the dollar to surge. Meanwhile, in the tech world, while new AI models are impressive, their adoption is slowing, and some analysts are predicting further drops for the S&P 500 and Nvidia in early 2027.",
   "cards": [
     {
       "source_item": {
         "source": "CNBC Markets",
-        "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-        "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-        "published": "Tue, 22 Dec 2026 23:24:32 GMT",
-        "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors."
+        "title": "Why the S&P 500 and Nvidia could be headed for new lows",
+        "link": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
+        "published": "Wed, 23 Dec 2026 19:00:01 GMT",
+        "summary": "Recent rallies in the S&P 500 and Nvidia could be short-lived, with further downside ahead in early 2027, says investor Todd Gordon."
       },
       "card": {
         "skip": false,
         "skip_reason": "",
-        "plain_headline": "Inverse Nvidia ETFs Surge, But Are They Worth It?",
-        "what_happened": "Inverse ETFs betting against Nvidia (NVDA) have seen significant gains in the past quarter. However, these funds are highlighted as not being suitable for long-term investors due to their short-term nature and potential for volatility.",
-        "what_happened_verbose": "Inverse Exchange Traded Funds (ETFs) that aim to profit from a decline in a specific stock or index have performed well recently, specifically those targeting the chip giant Nvidia (NVDA). These funds have reportedly surged about 40% in the fourth quarter. Despite this short-term success, the article cautions that inverse ETFs are generally not recommended for investors with a long-term investment horizon, as they are designed for short-term trading strategies and can be highly volatile.",
+        "plain_headline": "S&P 500 and Nvidia May Fall Further in Early 2027",
+        "what_happened": "Investor Todd Gordon believes that recent upward movements in the S&P 500 and Nvidia stock might be temporary. He predicts that both could experience further declines early in 2027.",
+        "what_happened_verbose": "Todd Gordon, an investor, has expressed a bearish outlook on two major market players: the S&P 500 index and the technology company Nvidia. Despite recent rallies, Gordon suggests these gains may not last. He forecasts that both the S&P 500, tracked by the SPY ETF, and Nvidia (NVDA), a key player in AI hardware, could see their stock prices fall to new lows. This prediction is specifically targeted for the early part of 2027, implying a potential downturn after a period of recovery or stability.",
         "theme": "Technology",
         "impact": "medium",
         "affected": [
           {
+            "ticker": "SPY",
+            "direction": "hurts",
+            "expected_move": "moderate",
+            "reason": "The S&P 500 is directly mentioned as potentially heading for new lows."
+          },
+          {
             "ticker": "NVDA",
             "direction": "hurts",
-            "expected_move": "small",
-            "reason": "Inverse ETFs profit when NVDA's stock price falls, indicating a negative sentiment or performance for the company that these funds are designed to capitalize on."
+            "expected_move": "moderate",
+            "reason": "Nvidia is specifically named as a stock that could see further downside."
           }
         ],
         "scenarios": {
           "base": {
-            "label": "Short-term traders profit from NVDA's volatility",
-            "condition": "Short-term market sentiment leads to fluctuations in NVDA's stock price, creating opportunities for inverse ETFs.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "most_likely",
-            "likelihood_pct": 60,
-            "tickers": [
-              {
-                "ticker": "NVDA",
-                "direction": "mixed",
-                "expected_move": "moderate",
-                "reason": "Inverse ETFs' gains are directly tied to NVDA's price declines, but NVDA itself may experience volatility from both positive and negative news."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Long-term investors ignore short-term inverse ETF gains",
-            "condition": "Long-term investors maintain confidence in NVDA's fundamental growth prospects, disregarding short-term inverse fund performance.",
-            "horizon": "next quarter",
+            "label": "Market downturn continues into 2027",
+            "condition": "Broader economic slowdown or specific sector headwinds persist.",
+            "horizon": "next 2-3 years",
             "likelihood": "plausible",
-            "likelihood_pct": 30,
+            "likelihood_pct": 40,
             "tickers": [
               {
-                "ticker": "NVDA",
-                "direction": "benefits",
+                "ticker": "SPY",
+                "direction": "hurts",
                 "expected_move": "moderate",
-                "reason": "Continued strong performance or positive outlook for NVDA would lead to gains for long-term holders, while inverse ETFs would suffer."
-              }
-            ]
-          },
-          "downside": {
-            "label": "Inverse ETFs continue to outperform due to NVDA weakness",
-            "condition": "Significant negative catalysts impact NVDA, causing its stock price to drop substantially, benefiting inverse ETFs.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "less_likely",
-            "likelihood_pct": 10,
-            "tickers": [
+                "reason": "General market sentiment turns negative, leading to broad index declines."
+              },
               {
                 "ticker": "NVDA",
                 "direction": "hurts",
                 "expected_move": "large",
-                "reason": "A sharp decline in NVDA's stock price would lead to substantial gains for inverse ETFs and significant losses for NVDA holders."
+                "reason": "AI spending by hyperscalers slows, impacting Nvidia's core business."
+              }
+            ]
+          },
+          "upside": {
+            "label": "Market resilience and AI demand continues",
+            "condition": "Economic conditions improve and AI adoption accelerates beyond expectations.",
+            "horizon": "next 2-3 years",
+            "likelihood": "plausible",
+            "likelihood_pct": 40,
+            "tickers": [
+              {
+                "ticker": "SPY",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Broad market participation in economic recovery lifts the index."
+              },
+              {
+                "ticker": "NVDA",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Continued strong demand for AI chips fuels revenue growth."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Short-term rally fades, confirming bearish view",
+            "condition": "The current rally proves to be a 'dead cat bounce' before a larger decline.",
+            "horizon": "next 1-2 years",
+            "likelihood": "less_likely",
+            "likelihood_pct": 20,
+            "tickers": [
+              {
+                "ticker": "SPY",
+                "direction": "hurts",
+                "expected_move": "large",
+                "reason": "Confirmation of the bearish forecast leads to significant selling pressure."
+              },
+              {
+                "ticker": "NVDA",
+                "direction": "hurts",
+                "expected_move": "large",
+                "reason": "Investor sentiment shifts decisively negative, triggering a sharp sell-off."
               }
             ]
           }
@@ -78,173 +102,63 @@
     {
       "source_item": {
         "source": "CNBC Markets",
-        "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
-        "link": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-        "published": "Wed, 23 Dec 2026 00:08:45 GMT",
-        "summary": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure."
+        "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+        "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+        "published": "Wed, 23 Dec 2026 23:31:24 GMT",
+        "summary": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes."
       },
       "card": {
         "skip": false,
         "skip_reason": "",
-        "plain_headline": "Chip Stocks Fall as AI Export Curbs Pass Congress",
-        "what_happened": "The S&P 500 ended a rally as chip stocks experienced a sell-off. This downturn followed Congress passing legislation that imposes export controls on AI chips, impacting companies involved in their production and sale.",
-        "what_happened_verbose": "The broader stock market, represented by the S&P 500 (SPY), saw its recent rally halted on Tuesday. A significant factor contributing to this market shift was a sell-off in semiconductor stocks. This decline was triggered by the passage of a new measure in Congress that introduces export controls specifically for artificial intelligence (AI) chips. These controls are likely to affect the international sales and distribution of advanced AI hardware, creating uncertainty for chip manufacturers and related technology companies.",
-        "theme": "Technology",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "NVDA",
-            "direction": "hurts",
-            "expected_move": "moderate",
-            "reason": "Export controls on AI chips directly impact NVDA's ability to sell its advanced products to certain international markets, potentially reducing revenue."
-          },
-          {
-            "ticker": "SMH",
-            "direction": "hurts",
-            "expected_move": "moderate",
-            "reason": "As an ETF tracking the semiconductor industry, SMH would be negatively affected by new regulations that restrict the export of key AI chip technology."
-          },
-          {
-            "ticker": "AMD",
-            "direction": "hurts",
-            "expected_move": "moderate",
-            "reason": "AMD, a competitor in AI accelerators, could face similar challenges with international sales due to the new export control measures."
-          }
-        ],
+        "plain_headline": "SpaceX's Rocket Catch Boosts Analyst Optimism",
+        "what_happened": "SpaceX successfully caught two parts of a rocket mid-air, a significant step towards reusable rocket technology. Wall Street analysts reacted positively to this achievement.",
+        "what_happened_verbose": "SpaceX achieved a major milestone in space exploration by successfully catching two separate components of one of its rockets during a single mission. This feat is a crucial advancement in developing fully reusable rocket systems, which could dramatically lower the cost of space travel. Following this success, numerous Wall Street analysts have issued positive notes, signaling a bullish sentiment towards the company's technological progress and future prospects in the aerospace industry.",
+        "theme": "Other",
+        "impact": "low",
+        "affected": [],
         "scenarios": {
           "base": {
-            "label": "Export controls create near-term uncertainty for chip stocks",
-            "condition": "The new AI chip export controls are implemented, leading to reduced international sales and investor caution for affected companies.",
-            "horizon": "next 1-2 weeks",
+            "label": "Reusable rocket tech proves viable and cost-effective",
+            "condition": "SpaceX continues to demonstrate reliability and cost savings from reusable rockets.",
+            "horizon": "next 1-3 years",
             "likelihood": "most_likely",
-            "likelihood_pct": 55,
+            "likelihood_pct": 60,
             "tickers": [
-              {
-                "ticker": "NVDA",
-                "direction": "hurts",
-                "expected_move": "moderate",
-                "reason": "Direct impact on NVDA's international sales of AI chips due to new regulations."
-              },
-              {
-                "ticker": "SMH",
-                "direction": "hurts",
-                "expected_move": "moderate",
-                "reason": "Broad negative sentiment across the semiconductor sector due to export restrictions."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Market shrugs off export controls, focuses on domestic demand",
-            "condition": "Domestic demand for AI chips remains strong, and the impact of export controls is perceived as manageable or limited to specific regions.",
-            "horizon": "next quarter",
-            "likelihood": "plausible",
-            "likelihood_pct": 35,
-            "tickers": [
-              {
-                "ticker": "NVDA",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Strong domestic AI build-out continues to drive demand, offsetting potential international sales impact."
-              },
               {
                 "ticker": "SPY",
                 "direction": "benefits",
                 "expected_move": "small",
-                "reason": "Broader market recovery as investors look past sector-specific regulatory news."
-              }
-            ]
-          },
-          "downside": {
-            "label": "Export curbs significantly disrupt global AI chip supply chains",
-            "condition": "The export controls lead to widespread disruption in the global supply chain for AI chips, impacting production and sales across multiple markets.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "less_likely",
-            "likelihood_pct": 10,
-            "tickers": [
-              {
-                "ticker": "NVDA",
-                "direction": "hurts",
-                "expected_move": "large",
-                "reason": "Severe reduction in global market access and potential retaliatory measures impacting NVDA's business."
-              },
-              {
-                "ticker": "SMH",
-                "direction": "hurts",
-                "expected_move": "large",
-                "reason": "Widespread negative impact across the semiconductor industry due to supply chain and market access disruptions."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "CNBC Markets",
-        "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-        "link": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
-        "published": "Tue, 22 Dec 2026 18:59:20 GMT",
-        "summary": "Big Blue has been rallying on growing optimism around its quantum business."
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "IBM Stock Rises on Quantum Computing Optimism",
-        "what_happened": "IBM's stock (IBM) has been on an upward trend, fueled by increasing optimism surrounding its advancements and business prospects in quantum computing.",
-        "what_happened_verbose": "International Business Machines (IBM) has seen its stock price rally recently. This positive movement is attributed to growing confidence among investors regarding the company's progress and future potential in the field of quantum computing. IBM's investments and breakthroughs in this cutting-edge technology are seen as a significant driver for its business outlook, leading to increased buying interest in its shares.",
-        "theme": "Technology",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "IBM",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "Positive sentiment and growing optimism around IBM's quantum business are directly driving its stock price higher."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "Quantum progress continues to drive IBM stock higher",
-            "condition": "IBM continues to announce positive developments and achieve milestones in its quantum computing business, maintaining investor confidence.",
-            "horizon": "next quarter",
-            "likelihood": "most_likely",
-            "likelihood_pct": 60,
-            "tickers": [
-              {
-                "ticker": "IBM",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Sustained positive news flow from IBM's quantum division fuels further stock appreciation."
+                "reason": "Success in reusable rockets could indirectly boost investor confidence in innovative sectors."
               }
             ]
           },
           "upside": {
-            "label": "Major quantum breakthrough leads to significant IBM stock jump",
-            "condition": "IBM announces a groundbreaking achievement in quantum computing that has immediate commercial applications or significantly advances the field.",
-            "horizon": "next 1-2 weeks",
+            "label": "SpaceX leads a new era of space commercialization",
+            "condition": "Reusable rockets enable rapid expansion of satellite deployment and space tourism.",
+            "horizon": "next 3-5 years",
             "likelihood": "plausible",
             "likelihood_pct": 30,
             "tickers": [
               {
-                "ticker": "IBM",
+                "ticker": "SPY",
                 "direction": "benefits",
-                "expected_move": "large",
-                "reason": "A major breakthrough in quantum computing would likely cause a substantial upward re-rating of IBM's stock."
+                "expected_move": "small",
+                "reason": "Significant advancements in space technology can spur broader market optimism."
               }
             ]
           },
           "downside": {
-            "label": "Quantum optimism fades amid competitive pressures or delays",
-            "condition": "Competitors make significant advances, or IBM faces delays or setbacks in its quantum computing roadmap, dampening investor enthusiasm.",
-            "horizon": "next quarter",
+            "label": "Technical challenges or cost hurdles emerge",
+            "condition": "The complexity of reusable rockets leads to unexpected delays or increased operational costs.",
+            "horizon": "next 1-2 years",
             "likelihood": "less_likely",
             "likelihood_pct": 10,
             "tickers": [
               {
-                "ticker": "IBM",
+                "ticker": "SPY",
                 "direction": "hurts",
-                "expected_move": "moderate",
-                "reason": "Disappointment or increased competition in quantum computing could lead to a pullback in IBM's stock."
+                "expected_move": "small",
+                "reason": "Setbacks in a high-profile venture could dampen investor sentiment towards speculative tech."
               }
             ]
           }
@@ -254,82 +168,439 @@
     {
       "source_item": {
         "source": "CNBC Markets",
-        "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
-        "link": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
-        "published": "Tue, 22 Dec 2026 18:06:17 GMT",
-        "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty."
+        "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+        "link": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+        "published": "Wed, 23 Dec 2026 17:38:57 GMT",
+        "summary": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as their predecessors. Analysts are watching whether stronger models will lift paid usage."
       },
       "card": {
         "skip": false,
         "skip_reason": "",
-        "plain_headline": "Nvidia Discount Presents Buying Opportunity",
-        "what_happened": "Despite political and leadership uncertainties, Nvidia (NVDA) is trading at a significant valuation discount. This, combined with strong earnings growth, is presented as a compelling opportunity for investors to buy the stock.",
-        "what_happened_verbose": "Nvidia (NVDA), a leading company in AI accelerators, is currently trading at what is described as a steep valuation discount. This means its stock price may be lower relative to its earnings and growth potential compared to its historical levels or peers. Despite facing some political headwinds and questions about its leadership, the company's strong earnings growth trajectory is highlighted. This combination of a discounted valuation and robust financial performance is presented as an attractive buying opportunity for investors.",
-        "theme": "Technology",
+        "plain_headline": "Anthropic's New AI Models Impress, But Adoption Growth Slows",
+        "what_happened": "AI company Anthropic's latest models, Claude Opus 5.6 and Sonnet 5.6, are receiving praise from Wall Street. However, the broader adoption and revenue growth for AI technologies are showing signs of slowing down.",
+        "what_happened_verbose": "Artificial intelligence company Anthropic has launched new versions of its AI models, Claude Opus 5.6 and Sonnet 5.6, which are reportedly impressing financial analysts. These new models are priced the same per token as their predecessors, a positive sign for cost-conscious users. Despite the technological advancements, the overall market for AI is experiencing a slowdown in adoption and revenue growth. Analysts are now closely watching to see if these superior models will be enough to significantly boost paid usage and reverse the current trend.",
+        "theme": "AI Infra",
         "impact": "medium",
         "affected": [
           {
-            "ticker": "NVDA",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "The article suggests NVDA's current valuation presents a buying opportunity due to strong earnings growth, implying potential for stock price appreciation."
+            "ticker": "GOOGL",
+            "direction": "mixed",
+            "expected_move": "small",
+            "reason": "Google is a competitor in the AI model space and also a potential partner/customer for AI infrastructure."
           },
           {
-            "ticker": "SMH",
+            "ticker": "NVDA",
             "direction": "benefits",
             "expected_move": "small",
-            "reason": "As a dominant player, NVDA's positive outlook and potential stock appreciation can have a positive spillover effect on the broader semiconductor ETF."
+            "reason": "Advanced AI models require significant computing power, benefiting AI hardware providers like Nvidia."
+          },
+          {
+            "ticker": "AMD",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "AMD's AI accelerators are also in demand for training and running complex AI models."
           }
         ],
         "scenarios": {
           "base": {
-            "label": "NVDA's valuation discount attracts buyers, driving stock up",
-            "condition": "Investors recognize NVDA's strong earnings growth and discounted valuation, leading to increased buying pressure despite uncertainties.",
-            "horizon": "next quarter",
-            "likelihood": "most_likely",
+            "label": "Improved models drive AI adoption and revenue",
+            "condition": "Anthropic's new models prove compelling enough to significantly increase paid usage and attract new customers.",
+            "horizon": "next 6-12 months",
+            "likelihood": "plausible",
             "likelihood_pct": 50,
             "tickers": [
               {
                 "ticker": "NVDA",
                 "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "The market capitalizes on the perceived undervaluation, leading to stock price gains."
+                "expected_move": "small",
+                "reason": "Increased demand for AI services translates to higher demand for AI chips."
               },
               {
-                "ticker": "SMH",
-                "direction": "benefits",
+                "ticker": "GOOGL",
+                "direction": "mixed",
                 "expected_move": "small",
-                "reason": "Positive sentiment around NVDA lifts the broader semiconductor sector."
+                "reason": "Google Cloud may benefit from increased AI workloads, but faces competition from specialized AI providers."
               }
             ]
           },
           "upside": {
-            "label": "Strong earnings and reduced uncertainty boost NVDA significantly",
-            "condition": "NVDA reports exceptionally strong earnings that exceed expectations, and political/leadership uncertainties are resolved favorably.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "plausible",
-            "likelihood_pct": 35,
+            "label": "AI adoption boom reignites growth",
+            "condition": "Anthropic's success sparks a broader resurgence in AI investment and adoption across industries.",
+            "horizon": "next 1-2 years",
+            "likelihood": "less_likely",
+            "likelihood_pct": 20,
             "tickers": [
               {
                 "ticker": "NVDA",
                 "direction": "benefits",
-                "expected_move": "large",
-                "reason": "Exceptional earnings and resolution of uncertainties would likely lead to a significant upward re-rating of NVDA's stock."
+                "expected_move": "moderate",
+                "reason": "A widespread AI boom would significantly increase demand for AI hardware."
+              },
+              {
+                "ticker": "AMD",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "AMD would also see substantial benefits from a surge in AI infrastructure spending."
               }
             ]
           },
           "downside": {
-            "label": "Political/leadership issues or slowing growth hurt NVDA",
-            "condition": "Political or leadership uncertainties escalate, or NVDA's earnings growth falters, causing the stock to decline despite the perceived discount.",
+            "label": "Slowing AI adoption persists despite better models",
+            "condition": "Broader economic factors or integration challenges limit the impact of improved AI models.",
+            "horizon": "next 6-12 months",
+            "likelihood": "plausible",
+            "likelihood_pct": 30,
+            "tickers": [
+              {
+                "ticker": "NVDA",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Slower AI adoption could lead to a moderation in the growth rate of AI chip demand."
+              },
+              {
+                "ticker": "GOOGL",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Slower growth in AI services could impact Google's cloud and advertising revenue projections."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "CNBC Markets",
+        "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+        "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+        "published": "Wed, 23 Dec 2026 16:22:33 GMT",
+        "summary": "Mike Khouw breaks down an options trade in Chewy."
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "Chewy Stock Sees Momentum Shift: Analyst Explains Trade",
+        "what_happened": "Analyst Mike Khouw is discussing a specific options trading strategy for Chewy, a pet supplies retailer, following a significant shift in its stock's momentum.",
+        "what_happened_verbose": "Mike Khouw, a market analyst, is providing insights into a trading strategy involving options for Chewy (CHWY), an online retailer specializing in pet food and supplies. The analysis comes after Chewy's stock experienced a notable change in its trading momentum, suggesting a potential shift in investor sentiment or market dynamics. Khouw breaks down how traders might position themselves using options to capitalize on or hedge against future price movements of Chewy's stock.",
+        "theme": "Consumer",
+        "impact": "medium",
+        "affected": [
+          {
+            "ticker": "CHWY",
+            "direction": "mixed",
+            "expected_move": "moderate",
+            "reason": "The story is directly about a specific trading strategy for Chewy's stock."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Momentum shift leads to sustained price movement",
+            "condition": "The options trade strategy is executed based on the analyst's expectation of continued momentum.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "most_likely",
+            "likelihood_pct": 50,
+            "tickers": [
+              {
+                "ticker": "CHWY",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "The options strategy is designed to profit from the anticipated price direction."
+              }
+            ]
+          },
+          "upside": {
+            "label": "Chewy stock experiences a strong positive reversal",
+            "condition": "Positive news or market sentiment drives Chewy's stock significantly higher, validating the bullish aspect of the trade.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "plausible",
+            "likelihood_pct": 30,
+            "tickers": [
+              {
+                "ticker": "CHWY",
+                "direction": "benefits",
+                "expected_move": "large",
+                "reason": "A strong upward move in the stock would lead to significant gains on the options trade."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Momentum reverses, leading to losses on the trade",
+            "condition": "The stock price moves against the direction anticipated by the options strategy, resulting in losses.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "plausible",
+            "likelihood_pct": 20,
+            "tickers": [
+              {
+                "ticker": "CHWY",
+                "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "An unfavorable price movement would result in losses for the options trade."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "CNBC Economy",
+        "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+        "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+        "published": "Thu, 24 Dec 2026 06:41:17 GMT",
+        "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture."
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "South Korea's AI boom boosts tech sector and education",
+        "what_happened": "South Korea experienced a significant AI boom in 2026, impacting various sectors. This surge led to higher pay for chip industry workers, increased student enrollment in semiconductor programs, and the integration of AI into public services and popular culture.",
+        "what_happened_verbose": "In 2026, South Korea saw a major surge in Artificial Intelligence (AI) development and adoption. This 'AI boom' had tangible effects, including increased wages for those working in the crucial semiconductor industry. It also sparked greater interest among students, leading to more enrollment in university programs focused on semiconductors, a key component of AI technology. Beyond the industry, AI began to be integrated into everyday life, appearing in public services and even influencing the country's vibrant pop culture scene.",
+        "theme": "Technology",
+        "impact": "medium",
+        "affected": [
+          {
+            "ticker": "XLK",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "Increased demand for AI technologies and semiconductors benefits the broader tech sector."
+          },
+          {
+            "ticker": "TSM",
+            "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "Higher demand for advanced chips, driven by AI, directly benefits leading foundries like TSM."
+          },
+          {
+            "ticker": "ASML",
+            "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "The expansion of advanced chip manufacturing, fueled by AI, increases demand for ASML's essential lithography equipment."
+          },
+          {
+            "ticker": "NVDA",
+            "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "AI accelerators are central to the AI boom, directly benefiting companies like Nvidia that supply these chips."
+          },
+          {
+            "ticker": "AMD",
+            "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "As a key player in AI accelerators, AMD stands to benefit from increased demand in the AI sector."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Continued AI investment drives semiconductor demand",
+            "condition": "Global investment in AI infrastructure and applications continues to grow, requiring more advanced semiconductor production.",
+            "horizon": "next quarter",
+            "likelihood": "most_likely",
+            "likelihood_pct": 60,
+            "tickers": [
+              {
+                "ticker": "TSM",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Increased chip orders from AI developers and tech companies."
+              },
+              {
+                "ticker": "NVDA",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Sustained demand for AI GPUs from hyperscalers and enterprises."
+              },
+              {
+                "ticker": "ASML",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Continued need for advanced EUV lithography machines to produce cutting-edge chips."
+              }
+            ]
+          },
+          "upside": {
+            "label": "AI integration accelerates beyond expectations",
+            "condition": "New AI applications emerge that significantly boost demand for specialized hardware and cloud services.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "plausible",
+            "likelihood_pct": 30,
+            "tickers": [
+              {
+                "ticker": "MSFT",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Increased adoption of AI services on Azure and within Microsoft's software suite."
+              },
+              {
+                "ticker": "GOOGL",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Greater use of Google Cloud AI services and Gemini models."
+              },
+              {
+                "ticker": "AMD",
+                "direction": "benefits",
+                "expected_move": "large",
+                "reason": "Successful market penetration of their AI accelerators in new use cases."
+              }
+            ]
+          },
+          "downside": {
+            "label": "AI development faces regulatory hurdles or slowdown",
+            "condition": "New regulations or unforeseen technical challenges slow the pace of AI development and adoption.",
             "horizon": "next quarter",
             "likelihood": "less_likely",
-            "likelihood_pct": 15,
+            "likelihood_pct": 10,
             "tickers": [
               {
                 "ticker": "NVDA",
                 "direction": "hurts",
                 "expected_move": "moderate",
-                "reason": "Escalating uncertainties or disappointing growth metrics could lead to a sell-off, negating the discount opportunity."
+                "reason": "Reduced demand for AI hardware if development stalls."
+              },
+              {
+                "ticker": "XLK",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Broad tech sector sentiment could weaken on AI slowdown fears."
+              },
+              {
+                "ticker": "TSM",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Lower chip orders from AI companies."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "CNBC Economy",
+        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+        "published": "Wed, 23 Dec 2026 15:16:06 GMT",
+        "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "US core inflation hits a 3-year high",
+        "what_happened": "The US central bank's preferred measure of inflation, core PCE, rose more than expected in November, reaching a three-year high. This acceleration suggests that underlying price pressures remain persistent, potentially influencing future Federal Reserve policy decisions.",
+        "what_happened_verbose": "The Personal Consumption Expenditures (PCE) price index, a key inflation gauge favored by the Federal Reserve, showed that core inflation (which excludes volatile food and energy prices) accelerated to its highest level in three years. Economists had anticipated that November's PCE inflation would be flat month-over-month and rise by 3.7% year-over-year. However, the actual figures indicated stronger underlying price pressures. This persistent inflation could lead the Federal Reserve to maintain higher interest rates for longer or delay rate cuts.",
+        "theme": "Monetary Policy",
+        "impact": "high",
+        "affected": [
+          {
+            "ticker": "TLT",
+            "direction": "hurts",
+            "expected_move": "moderate",
+            "reason": "Higher-than-expected inflation typically leads to expectations of higher interest rates, which hurts bond prices."
+          },
+          {
+            "ticker": "IEF",
+            "direction": "hurts",
+            "expected_move": "moderate",
+            "reason": "Rising inflation expectations and potential for prolonged higher rates negatively impact intermediate-term bonds."
+          },
+          {
+            "ticker": "SHY",
+            "direction": "hurts",
+            "expected_move": "small",
+            "reason": "While less sensitive than longer-duration bonds, short-term rates may also remain elevated."
+          },
+          {
+            "ticker": "XLF",
+            "direction": "mixed",
+            "expected_move": "small",
+            "reason": "Higher rates can benefit bank net interest margins, but persistent inflation and delayed rate cuts can also signal economic slowdown concerns."
+          },
+          {
+            "ticker": "SPY",
+            "direction": "hurts",
+            "expected_move": "small",
+            "reason": "Concerns about persistent inflation and the Fed's response can dampen overall stock market sentiment."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Fed holds rates higher for longer due to sticky inflation",
+            "condition": "Inflation remains elevated, forcing the Federal Reserve to maintain its current restrictive monetary policy stance for an extended period.",
+            "horizon": "next quarter",
+            "likelihood": "most_likely",
+            "likelihood_pct": 55,
+            "tickers": [
+              {
+                "ticker": "TLT",
+                "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "Higher expected rates pressure bond prices downwards."
+              },
+              {
+                "ticker": "XLF",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Banks may benefit from sustained higher net interest margins."
+              },
+              {
+                "ticker": "SPY",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Market sentiment may weaken due to prolonged restrictive policy."
+              }
+            ]
+          },
+          "upside": {
+            "label": "Inflation unexpectedly cools, allowing for earlier Fed cuts",
+            "condition": "Subsequent inflation data shows a significant and sustained decline, prompting the Fed to consider earlier rate cuts.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "plausible",
+            "likelihood_pct": 35,
+            "tickers": [
+              {
+                "ticker": "TLT",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Anticipation of Fed rate cuts boosts bond prices."
+              },
+              {
+                "ticker": "SPY",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Lower rates can stimulate economic activity and improve market sentiment."
+              },
+              {
+                "ticker": "XLF",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Lower rates could compress bank net interest margins."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Inflation accelerates further, risking stagflation",
+            "condition": "Inflation continues to rise or remains stubbornly high, coupled with slowing economic growth, creating a stagflationary environment.",
+            "horizon": "next quarter",
+            "likelihood": "less_likely",
+            "likelihood_pct": 10,
+            "tickers": [
+              {
+                "ticker": "TLT",
+                "direction": "hurts",
+                "expected_move": "large",
+                "reason": "Severe pressure on bonds if inflation remains high and rates are forced even higher."
+              },
+              {
+                "ticker": "SPY",
+                "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "Economic growth concerns and high inflation weigh heavily on equities."
+              },
+              {
+                "ticker": "HYG",
+                "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "Increased credit risk and potential for defaults in a stagflationary environment."
               }
             ]
           }
@@ -347,35 +618,41 @@
       "card": {
         "skip": false,
         "skip_reason": "",
-        "plain_headline": "Japan banks invest heavily in India's growing economy",
-        "what_happened": "Major Japanese banks are significantly increasing their investments in India, betting on the country's economic expansion. This move contrasts with Western lenders who are more cautious about expanding in the Indian market.",
-        "what_happened_verbose": "Japanese financial giants are committing billions of dollars to India, signaling strong confidence in its economic trajectory. This strategic investment comes at a time when banks from Western countries are adopting a more reserved approach to growth in India. The Japanese banks are likely seeking higher returns and diversification away from their domestic market, which has faced prolonged periods of low growth and interest rates.",
-        "theme": "Macro",
+        "plain_headline": "Japan's banks invest heavily in India's growing credit market",
+        "what_happened": "Major Japanese banks are making substantial investments in India's credit market, signaling confidence in the country's economic growth. This move contrasts with Western lenders who are more cautious about expanding their presence in India.",
+        "what_happened_verbose": "Leading Japanese financial institutions are committing billions of dollars to India's burgeoning credit sector. This strategic investment reflects a strong belief in India's economic expansion and the potential for attractive returns in its lending market. Notably, this aggressive stance from Japanese banks stands in contrast to many Western financial firms, which are adopting a more reserved approach to increasing their exposure to India. The Japanese banks are essentially betting on India's continued growth trajectory.",
+        "theme": "Banks",
         "impact": "medium",
         "affected": [
           {
             "ticker": "INDA",
             "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "Increased investment from major global banks like Japan's megabanks signals growing confidence and capital inflow into India, potentially boosting the Indian equity market."
+            "expected_move": "small",
+            "reason": "Increased foreign investment and capital flows into India's financial sector can support the broader Indian market."
           },
           {
-            "ticker": "EWJ",
+            "ticker": "ITUB",
             "direction": "mixed",
             "expected_move": "small",
-            "reason": "Japanese banks are deploying capital abroad, which could represent a shift away from domestic investments, potentially impacting the Japanese market slightly."
+            "reason": "While not directly involved, increased foreign capital in emerging markets can sometimes benefit other regional banks."
           },
           {
             "ticker": "HSBC",
             "direction": "mixed",
             "expected_move": "small",
-            "reason": "As a global bank with significant Asian exposure, HSBC may see opportunities or competitive dynamics shift due to these large Japanese investments in India."
+            "reason": "As a global bank with Asian exposure, HSBC could see indirect benefits from strong emerging market growth, but also faces competition."
+          },
+          {
+            "ticker": "UBS",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "As a global wealth manager, UBS may benefit from increased investment flows into growth markets like India."
           }
         ],
         "scenarios": {
           "base": {
-            "label": "Continued strong growth in India attracts more foreign capital",
-            "condition": "India's economy continues its robust growth trajectory, and regulatory environments remain favorable for foreign investment.",
+            "label": "India's growth continues, attracting more foreign capital",
+            "condition": "India maintains its strong economic growth trajectory, making its credit market attractive for sustained foreign investment.",
             "horizon": "next quarter",
             "likelihood": "most_likely",
             "likelihood_pct": 60,
@@ -383,42 +660,54 @@
               {
                 "ticker": "INDA",
                 "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Sustained capital inflows from major banks will likely drive up Indian equity valuations."
+                "expected_move": "small",
+                "reason": "Continued capital inflows support the Indian equity market."
               },
               {
-                "ticker": "EWJ",
-                "direction": "mixed",
+                "ticker": "UBS",
+                "direction": "benefits",
                 "expected_move": "small",
-                "reason": "Japanese banks continue to diversify, potentially leading to modest outflows from Japan."
+                "reason": "Increased opportunities for wealth management and investment services in a growing economy."
+              },
+              {
+                "ticker": "HSBC",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Exposure to a growing Asian economy can boost overall performance."
               }
             ]
           },
           "upside": {
-            "label": "India becomes a primary growth engine for global banks",
-            "condition": "India significantly outperforms global growth expectations, and Japanese banks deepen their commitment with further large-scale investments.",
-            "horizon": "next 1-2 years",
+            "label": "India's credit market boom exceeds expectations",
+            "condition": "India's economic growth accelerates beyond current forecasts, leading to a significant expansion and increased profitability in its credit markets.",
+            "horizon": "next 1-2 weeks",
             "likelihood": "plausible",
             "likelihood_pct": 30,
             "tickers": [
               {
                 "ticker": "INDA",
                 "direction": "benefits",
-                "expected_move": "large",
-                "reason": "Massive capital deployment and strong economic performance could lead to significant outperformance of Indian equities."
+                "expected_move": "moderate",
+                "reason": "Stronger growth signals could attract broader investor interest."
               },
               {
-                "ticker": "HSBC",
+                "ticker": "ITUB",
                 "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Increased financial activity and growth in India would directly benefit global banks with strong Asian presence."
+                "expected_move": "small",
+                "reason": "Positive sentiment in emerging markets can spill over to other regional banks."
+              },
+              {
+                "ticker": "BX",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Increased AUM from investments in high-growth emerging markets."
               }
             ]
           },
           "downside": {
-            "label": "Geopolitical risks or economic slowdown in India",
-            "condition": "Unexpected geopolitical tensions or a significant slowdown in India's economic growth leads Japanese banks to reassess their investments.",
-            "horizon": "next 6 months",
+            "label": "India's growth falters, leading to credit market stress",
+            "condition": "Unexpected economic headwinds in India lead to a slowdown, increasing credit risk and deterring foreign investment.",
+            "horizon": "next quarter",
             "likelihood": "less_likely",
             "likelihood_pct": 10,
             "tickers": [
@@ -426,13 +715,19 @@
                 "ticker": "INDA",
                 "direction": "hurts",
                 "expected_move": "moderate",
-                "reason": "Capital flight or reduced investment due to negative developments in India would pressure the market."
+                "reason": "Deteriorating economic conditions and credit quality would negatively impact the Indian market."
               },
               {
-                "ticker": "EWJ",
-                "direction": "benefits",
+                "ticker": "HYG",
+                "direction": "hurts",
                 "expected_move": "small",
-                "reason": "If Japanese banks pull back from India, they might redeploy capital domestically, offering a small boost to Japanese assets."
+                "reason": "Increased risk aversion in emerging markets can lead to wider credit spreads."
+              },
+              {
+                "ticker": "EMB",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Deterioration in emerging market credit conditions would pressure USD-denominated debt."
               }
             ]
           }
@@ -450,207 +745,878 @@
       "card": {
         "skip": false,
         "skip_reason": "",
-        "plain_headline": "China's low bond yields spark fears of economic stagnation",
-        "what_happened": "China is experiencing record-low bond yields, raising concerns about a potential 'Japan-style' economic stagnation. This is happening because households are saving more and businesses are hesitant to borrow, leading investors to put excess money into government bonds.",
-        "what_happened_verbose": "China's government bond yields have fallen to historic lows, a sign that investors are seeking safety amid economic uncertainty. This situation mirrors Japan's 'lost decades,' where low inflation and weak demand led to prolonged economic stagnation. The trend is driven by cautious consumers who are saving more rather than spending, and businesses that are reluctant to take on new debt due to uncertain future prospects. Consequently, available liquidity is flowing into safe-haven assets like government bonds, pushing yields down and potentially signaling a lack of dynamic economic activity.",
+        "plain_headline": "China's low bond yields spark Japan-style stagnation fears",
+        "what_happened": "China is experiencing record-low bond yields, raising concerns about a potential economic stagnation similar to Japan's 'lost decades'. This situation arises as households save more and businesses are hesitant to borrow, leading investors to pour money into government bonds.",
+        "what_happened_verbose": "China's government bond yields have fallen to historic lows, a development that is fueling worries of an economic slump akin to Japan's prolonged period of stagnation. The underlying cause appears to be a combination of cautious consumer behavior, with households prioritizing saving over spending, and businesses being reluctant to take on new debt. Consequently, excess money, or liquidity, is increasingly being channeled into the safety of government bonds, pushing their yields down and potentially indicating a lack of robust private sector investment and consumption.",
         "theme": "Macro",
         "impact": "medium",
         "affected": [
           {
-            "ticker": "EEM",
-            "direction": "hurts",
-            "expected_move": "moderate",
-            "reason": "Low yields and potential stagnation in China, a major component of emerging markets, can drag down overall emerging market performance."
-          },
-          {
             "ticker": "FXI",
             "direction": "hurts",
             "expected_move": "moderate",
-            "reason": "A stagnant Chinese economy with low investment appetite would negatively impact the performance of large Chinese companies."
+            "reason": "Low yields and economic stagnation fears can negatively impact investor sentiment towards Chinese equities."
+          },
+          {
+            "ticker": "EEM",
+            "direction": "hurts",
+            "expected_move": "small",
+            "reason": "A slowdown in China, a major component of emerging markets, can drag down broader emerging market indices."
           },
           {
             "ticker": "KWEB",
             "direction": "hurts",
             "expected_move": "moderate",
-            "reason": "Chinese internet companies, often reliant on domestic consumer spending and business investment, would suffer from a prolonged period of economic weakness."
+            "reason": "Chinese internet companies are sensitive to domestic economic conditions and consumer spending."
+          },
+          {
+            "ticker": "TLT",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "If global investors seek safe havens, demand for developed market government bonds could increase."
           },
           {
             "ticker": "CYB",
             "direction": "mixed",
             "expected_move": "small",
-            "reason": "A weaker Chinese economy might put downward pressure on the Yuan, but capital flows into safe-haven bonds could offer some support."
+            "reason": "A weaker Chinese economy could pressure the Yuan, but safe-haven flows might also support it."
           }
         ],
         "scenarios": {
           "base": {
-            "label": "China's economy continues slow growth with low inflation",
-            "condition": "The Chinese government manages to avoid a sharp downturn but fails to stimulate significant domestic demand or business investment.",
-            "horizon": "next 6 months",
+            "label": "China's economy experiences slow growth and low inflation",
+            "condition": "China's economic growth remains subdued, with low inflation and limited private sector demand, leading to persistently low bond yields.",
+            "horizon": "next quarter",
             "likelihood": "most_likely",
             "likelihood_pct": 55,
             "tickers": [
               {
-                "ticker": "EEM",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "Continued sluggishness in China will be a drag on emerging markets."
-              },
-              {
                 "ticker": "FXI",
                 "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "Continued economic weakness weighs on Chinese stock market performance."
+              },
+              {
+                "ticker": "KWEB",
+                "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "Reduced consumer spending and business investment impact Chinese tech firms."
+              },
+              {
+                "ticker": "TLT",
+                "direction": "benefits",
                 "expected_move": "small",
-                "reason": "Companies within the ETF will likely experience muted growth prospects."
+                "reason": "Global flight to safety could increase demand for US Treasuries."
               }
             ]
           },
           "upside": {
-            "label": "Stimulus measures successfully boost domestic demand",
-            "condition": "Chinese authorities implement effective fiscal and monetary stimulus that reignites consumer spending and business investment.",
-            "horizon": "next 1-2 quarters",
+            "label": "China implements stimulus, boosting growth and yields",
+            "condition": "The Chinese government enacts significant fiscal or monetary stimulus measures that successfully reignite economic growth and private sector activity.",
+            "horizon": "next 1-2 weeks",
             "likelihood": "plausible",
             "likelihood_pct": 35,
             "tickers": [
               {
-                "ticker": "EEM",
+                "ticker": "FXI",
                 "direction": "benefits",
                 "expected_move": "moderate",
-                "reason": "A revitalized Chinese economy would significantly boost emerging market sentiment and performance."
+                "reason": "Stimulus measures could improve investor sentiment and corporate earnings."
               },
               {
-                "ticker": "KWEB",
+                "ticker": "EEM",
                 "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Increased consumer spending and digital adoption would directly benefit Chinese tech companies."
+                "expected_move": "small",
+                "reason": "A stronger Chinese economy would benefit the broader emerging markets index."
+              },
+              {
+                "ticker": "CYB",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Economic recovery could lead to a stronger Yuan."
               }
             ]
           },
           "downside": {
-            "label": "Deflationary spiral and capital flight",
-            "condition": "China enters a deflationary spiral, leading to widespread business failures and significant capital outflows.",
-            "horizon": "next 1-2 years",
+            "label": "China enters prolonged deflationary spiral",
+            "condition": "Deflationary pressures intensify, leading to a sustained period of economic contraction and asset price declines, similar to Japan's worst periods.",
+            "horizon": "next quarter",
             "likelihood": "less_likely",
             "likelihood_pct": 10,
             "tickers": [
               {
-                "ticker": "EEM",
+                "ticker": "FXI",
                 "direction": "hurts",
                 "expected_move": "large",
-                "reason": "A severe Chinese downturn would trigger a broad sell-off in emerging markets."
+                "reason": "Severe economic downturn and deflation would cripple Chinese stock valuations."
+              },
+              {
+                "ticker": "KWEB",
+                "direction": "hurts",
+                "expected_move": "large",
+                "reason": "Deflation and weak demand would severely impact Chinese tech companies."
+              },
+              {
+                "ticker": "FCX",
+                "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "A deep Chinese slowdown would significantly reduce demand for industrial commodities like copper."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "MarketWatch Top",
+        "title": "You could have over $400 in unused perks hiding in your subscriptions",
+        "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 12:48:00 GMT",
+        "summary": "Time to check whether those recurring charges are worth your hard-earned money."
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "Unused subscription perks could be worth hundreds",
+        "what_happened": "Many subscription services offer perks like free trials, discounts, or bonus content that go unused. This article encourages consumers to review their subscriptions to identify and utilize these benefits, potentially saving money or gaining extra value.",
+        "what_happened_verbose": "This story highlights that consumers might be paying for subscription services without fully utilizing all the benefits they offer. These can include things like free streaming services with a phone plan, discounts on partner products, or bonus content. By auditing their subscriptions, individuals can potentially unlock hundreds of dollars in value they're already paying for, or decide to cancel services they don't use, leading to direct savings.",
+        "theme": "Consumer",
+        "impact": "low",
+        "affected": [],
+        "scenarios": {
+          "base": {
+            "label": "Consumers optimize subscription spending",
+            "condition": "Consumers actively review and utilize subscription benefits.",
+            "horizon": "next quarter",
+            "likelihood": "most_likely",
+            "likelihood_pct": 60,
+            "tickers": []
+          },
+          "upside": {
+            "label": "Subscription services offer new value-adds",
+            "condition": "Companies enhance their subscription offerings with more attractive, easily accessible perks.",
+            "horizon": "next 6 months",
+            "likelihood": "plausible",
+            "likelihood_pct": 30,
+            "tickers": []
+          },
+          "downside": {
+            "label": "Consumers ignore subscription value",
+            "condition": "Consumers remain passive and do not engage with optimizing their subscription services.",
+            "horizon": "next quarter",
+            "likelihood": "less_likely",
+            "likelihood_pct": 10,
+            "tickers": []
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "MarketWatch Top",
+        "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+        "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 12:46:00 GMT",
+        "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’"
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "Avoiding holiday gift exchanges with friends",
+        "what_happened": "A person is seeking advice on how to politely exit a tradition of exchanging holiday gifts with friends, particularly when some gifts are perceived as low quality or uninspired.",
+        "what_happened_verbose": "The article addresses a personal dilemma: how to stop participating in a friend group's holiday gift exchange tradition. The individual finds the practice burdensome, especially when gifts received are not well-received or feel like a chore to give. The advice focuses on communication strategies to extricate oneself from the gift-giving obligation without damaging friendships.",
+        "theme": "Consumer",
+        "impact": "low",
+        "affected": [],
+        "scenarios": {
+          "base": {
+            "label": "Friends agree to a gift-exchange hiatus",
+            "condition": "The group collectively decides to pause or alter the gift exchange tradition.",
+            "horizon": "next holiday season",
+            "likelihood": "most_likely",
+            "likelihood_pct": 50,
+            "tickers": []
+          },
+          "upside": {
+            "label": "Gift exchange evolves to a charitable focus",
+            "condition": "The group shifts to donating to charity instead of exchanging gifts.",
+            "horizon": "next holiday season",
+            "likelihood": "plausible",
+            "likelihood_pct": 30,
+            "tickers": []
+          },
+          "downside": {
+            "label": "Gift exchange continues with awkwardness",
+            "condition": "The individual continues participating despite dissatisfaction, or attempts to exit cause friction.",
+            "horizon": "next holiday season",
+            "likelihood": "less_likely",
+            "likelihood_pct": 20,
+            "tickers": []
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "MarketWatch Top",
+        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 12:15:00 GMT",
+        "summary": "“Her employer does not offer any retirement plan.”"
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "39-year-old with high income has low retirement savings",
+        "what_happened": "A 39-year-old earning $115,000 annually, living rent-free, has only $30,000 saved for retirement and no employer-sponsored plan. The article explores whether it's too late for her to catch up on retirement savings.",
+        "what_happened_verbose": "This story presents a financial planning case study of a 39-year-old woman earning a substantial income ($115,000) and benefiting from free housing. Despite these advantages, her retirement savings are only $30,000, and her employer does not offer a retirement plan like a 401(k). The core question is whether she can still adequately save for retirement given her age and current savings rate, and what steps she should take.",
+        "theme": "Consumer",
+        "impact": "low",
+        "affected": [
+          {
+            "ticker": "SPY",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "Increased individual investment in broad market ETFs like SPY would be a likely outcome if the individual decides to boost retirement savings."
+          },
+          {
+            "ticker": "XLF",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "Financial institutions within XLF would benefit from increased investment flows into retirement accounts and financial advisory services."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Aggressive saving and investing catches up",
+            "condition": "The individual significantly increases her savings rate and invests wisely, benefiting from compounding.",
+            "horizon": "next 20-25 years",
+            "likelihood": "most_likely",
+            "likelihood_pct": 60,
+            "tickers": [
+              {
+                "ticker": "SPY",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Increased contributions to a broad market ETF will directly benefit from market growth over the long term."
+              }
+            ]
+          },
+          "upside": {
+            "label": "Employer offers a retirement plan",
+            "condition": "The individual's employer starts offering a retirement savings plan, potentially with matching contributions.",
+            "horizon": "next 1-2 years",
+            "likelihood": "plausible",
+            "likelihood_pct": 25,
+            "tickers": [
+              {
+                "ticker": "XLF",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Introduction of an employer plan could lead to increased assets under management for financial service providers."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Savings rate remains insufficient",
+            "condition": "The individual continues with a low savings rate, leading to insufficient retirement funds.",
+            "horizon": "next 20-25 years",
+            "likelihood": "less_likely",
+            "likelihood_pct": 15,
+            "tickers": []
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "MarketWatch Top",
+        "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+        "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 12:06:00 GMT",
+        "summary": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break flight."
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "Santa Claus rally begins amid S&P 500 holiday streak",
+        "what_happened": "The 'Santa Claus rally,' a historical pattern of stock market gains in late December, has begun. This article examines whether it can break a rare losing streak for the S&P 500 during the holiday period.",
+        "what_happened_verbose": "The 'Santa Claus rally' refers to a tendency for the stock market, particularly the S&P 500 index, to rise during the last week of December and the first two days of January. This year, the rally starts amidst an unusual losing streak for the S&P 500 during the holiday season. The piece also touches on other market-related news, including analyst stock picks for 2027, how retailers use data for pricing, and optimal times to book spring break flights.",
+        "theme": "Macro",
+        "impact": "medium",
+        "affected": [
+          {
+            "ticker": "SPY",
+            "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "The S&P 500 is directly tracked by SPY, which would benefit from a rally."
+          },
+          {
+            "ticker": "QQQ",
+            "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "As a tech-heavy index, the Nasdaq 100 (tracked by QQQ) often participates in broad market rallies."
+          },
+          {
+            "ticker": "XLF",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "Financials often perform well in positive market environments, benefiting sector ETFs like XLF."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Santa Claus rally breaks the losing streak",
+            "condition": "Seasonal optimism and year-end adjustments drive the S&P 500 higher through early January.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "most_likely",
+            "likelihood_pct": 55,
+            "tickers": [
+              {
+                "ticker": "SPY",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Direct exposure to the S&P 500 means SPY will capture the gains of the rally."
+              },
+              {
+                "ticker": "QQQ",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Tech stocks often lead market rallies, benefiting the tech-heavy QQQ."
+              }
+            ]
+          },
+          "upside": {
+            "label": "Strong rally exceeds historical averages",
+            "condition": "Unexpected positive economic news or strong corporate earnings fuel an unusually robust holiday rally.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "plausible",
+            "likelihood_pct": 30,
+            "tickers": [
+              {
+                "ticker": "SPY",
+                "direction": "benefits",
+                "expected_move": "large",
+                "reason": "A significantly stronger-than-usual rally would lead to a large positive move in SPY."
+              },
+              {
+                "ticker": "QQQ",
+                "direction": "benefits",
+                "expected_move": "large",
+                "reason": "Growth-oriented tech stocks in QQQ could see outsized gains in a strong rally."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Holiday losing streak continues",
+            "condition": "Negative economic data or geopolitical events dampen market sentiment, extending the holiday slump.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "less_likely",
+            "likelihood_pct": 15,
+            "tickers": [
+              {
+                "ticker": "SPY",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "A continuation of the losing streak would result in a small negative move for SPY."
+              },
+              {
+                "ticker": "VXX",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Increased market fear during a losing streak could benefit volatility products like VXX."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "Investing.com",
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "link": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+        "published": "2026-12-24 12:42:22",
+        "summary": ""
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "Meta ordered to stop selling smart glasses in Netherlands",
+        "what_happened": "A Dutch court has ruled that Meta Platforms must stop selling its smart glasses in the Netherlands. The ruling stems from privacy concerns related to the data collected by the glasses' cameras.",
+        "what_happened_verbose": "A court in the Netherlands has issued an injunction requiring Meta Platforms to cease sales of its smart glasses within the country. This decision is based on allegations that the devices violate privacy regulations by collecting personal data without adequate consent. This could impact Meta's Reality Labs division, which is already facing significant investment and losses.",
+        "theme": "Technology",
+        "impact": "low",
+        "affected": [
+          {
+            "ticker": "META",
+            "direction": "hurts",
+            "expected_move": "small",
+            "reason": "The ruling directly impacts Meta's sales in a specific European market and raises ongoing privacy concerns for its hardware products."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Limited geographic impact, privacy concerns persist",
+            "condition": "The ruling remains confined to the Netherlands and Meta addresses privacy concerns with minimal product changes.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "most_likely",
+            "likelihood_pct": 60,
+            "tickers": [
+              {
+                "ticker": "META",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Continued privacy scrutiny could weigh on sentiment for Meta's hardware ventures."
+              }
+            ]
+          },
+          "upside": {
+            "label": "Meta successfully appeals or resolves privacy issues",
+            "condition": "Meta quickly resolves the privacy issues or successfully appeals the Dutch court's decision.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "less_likely",
+            "likelihood_pct": 20,
+            "tickers": [
+              {
+                "ticker": "META",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Resolution of legal challenges would remove a minor overhang for the stock."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Broader privacy crackdown impacts Meta's hardware",
+            "condition": "Similar privacy rulings emerge in other key markets, forcing Meta to alter its product strategy significantly.",
+            "horizon": "next quarter",
+            "likelihood": "plausible",
+            "likelihood_pct": 20,
+            "tickers": [
+              {
+                "ticker": "META",
+                "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "Widespread regulatory action could significantly impede the growth and profitability of Meta's Reality Labs segment."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "Investing.com",
+        "title": "Michael Burry bets on UK homebuilder Barratt Redrow",
+        "link": "https://www.investing.com/news/stock-market-news/michael-burry-bets-on-uk-homebuilder-barratt-redrow-5103815",
+        "published": "2026-12-24 12:31:52",
+        "summary": ""
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "Michael Burry takes a stake in UK homebuilder",
+        "what_happened": "Noted investor Michael Burry has reportedly taken a significant stake in UK-based homebuilder Barratt Developments. This move suggests Burry sees value or potential upside in the UK real estate market.",
+        "what_happened_verbose": "Michael Burry, famous for his 'big short' bet against the US housing market, has disclosed a substantial investment in Barratt Developments, a major UK homebuilder. This position indicates Burry's contrarian view on the UK housing sector, which has faced headwinds from rising interest rates and economic uncertainty. Investors will be watching to see if this signals a turning point for the sector.",
+        "theme": "Real Estate",
+        "impact": "medium",
+        "affected": [
+          {
+            "ticker": "DHI",
+            "direction": "mixed",
+            "expected_move": "small",
+            "reason": "While not directly invested, Burry's bet on a UK homebuilder could signal a broader view on interest rate sensitivity and housing demand, potentially affecting sentiment for US homebuilders."
+          },
+          {
+            "ticker": "LEN",
+            "direction": "mixed",
+            "expected_move": "small",
+            "reason": "Similar to DHI, Burry's move could influence investor sentiment towards rate-sensitive sectors like US homebuilding."
+          },
+          {
+            "ticker": "PHM",
+            "direction": "mixed",
+            "expected_move": "small",
+            "reason": "Burry's contrarian bet on UK housing might lead investors to re-evaluate other housing markets, including the US."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Burry's bet is a contrarian signal for UK housing",
+            "condition": "Barratt Developments performs well, validating Burry's thesis on UK housing recovery despite current economic conditions.",
+            "horizon": "next quarter",
+            "likelihood": "plausible",
+            "likelihood_pct": 50,
+            "tickers": [
+              {
+                "ticker": "DHI",
+                "direction": "mixed",
+                "expected_move": "small",
+                "reason": "Positive sentiment from a UK housing turnaround could spill over to US homebuilders."
+              },
+              {
+                "ticker": "LEN",
+                "direction": "mixed",
+                "expected_move": "small",
+                "reason": "Investor focus on housing could increase trading volume and interest in the sector."
+              }
+            ]
+          },
+          "upside": {
+            "label": "UK housing market shows broad signs of recovery",
+            "condition": "Interest rates fall in the UK, boosting demand for new homes and leading to strong performance for Barratt and peers.",
+            "horizon": "next 6 months",
+            "likelihood": "less_likely",
+            "likelihood_pct": 20,
+            "tickers": [
+              {
+                "ticker": "DHI",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "A broad housing recovery, even if starting in the UK, could signal improving conditions for US homebuilders."
+              },
+              {
+                "ticker": "LEN",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Falling rates and recovering demand would directly benefit homebuilders' sales and margins."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Burry's bet fails as UK housing market declines",
+            "condition": "Barratt Developments' stock falls significantly, indicating Burry's thesis was incorrect and the UK housing market remains weak.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "plausible",
+            "likelihood_pct": 30,
+            "tickers": [
+              {
+                "ticker": "DHI",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "A failed contrarian bet by a prominent investor could dampen sentiment for the entire housing sector."
+              },
+              {
+                "ticker": "LEN",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Negative news from the UK housing market could be interpreted as a broader risk for rate-sensitive industries."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "Investing.com",
+        "title": "Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer",
+        "link": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
+        "published": "2026-12-24 12:24:30",
+        "summary": ""
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "Imperial Tobacco backs $38.5B offer for Altria, Japan Tobacco",
+        "what_happened": "Imperial Brands has provisionally agreed to a 'final' offer worth $38.5 billion that involves both Altria and Japan Tobacco. The details suggest a potential consolidation or significant transaction within the tobacco industry.",
+        "what_happened_verbose": "Imperial Brands has indicated provisional support for a 'final' offer totaling $38.5 billion, which includes participation from both Altria and Japan Tobacco. While the exact structure of the deal is not fully detailed, it points towards a major strategic move or potential acquisition within the global tobacco sector. Such a large transaction could reshape market dynamics and competitive landscapes.",
+        "theme": "Other",
+        "impact": "medium",
+        "affected": [
+          {
+            "ticker": "XLF",
+            "direction": "mixed",
+            "expected_move": "small",
+            "reason": "A large M&A deal in the tobacco sector could create ripple effects in the broader financials sector, impacting investment banks involved or related consumer staples."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Deal progresses, but final terms remain uncertain",
+            "condition": "The provisional backing holds, and negotiations continue towards a finalized agreement, with market participants awaiting more details.",
+            "horizon": "next quarter",
+            "likelihood": "most_likely",
+            "likelihood_pct": 60,
+            "tickers": [
+              {
+                "ticker": "XLF",
+                "direction": "mixed",
+                "expected_move": "small",
+                "reason": "Uncertainty around the deal's structure and finalization could lead to minor volatility in related financial instruments."
+              }
+            ]
+          },
+          "upside": {
+            "label": "Deal finalized, creating industry consolidation",
+            "condition": "The $38.5 billion offer is successfully completed, leading to significant consolidation and potential synergies within the tobacco industry.",
+            "horizon": "next 6 months",
+            "likelihood": "less_likely",
+            "likelihood_pct": 20,
+            "tickers": [
+              {
+                "ticker": "XLF",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Successful large-scale M&A can boost deal advisory and financing businesses within the financial sector."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Deal collapses due to regulatory or financial hurdles",
+            "condition": "The proposed offer faces significant regulatory challenges or financing issues, leading to its abandonment.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "plausible",
+            "likelihood_pct": 20,
+            "tickers": [
+              {
+                "ticker": "XLF",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "A failed major deal could negatively impact the reputation of involved financial institutions and create market jitters."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "Investing.com",
+        "title": "US stock futures rise as US-China trade truce lifts sentiment",
+        "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+        "published": "2026-12-24 12:18:18",
+        "summary": ""
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "US stocks rise on US-China trade truce optimism",
+        "what_happened": "US stock futures are showing gains as sentiment improves following news of a trade truce between the United States and China. This de-escalation of trade tensions is lifting market optimism.",
+        "what_happened_verbose": "Futures for US stock markets are trading higher, indicating a positive open for equities. This optimism is largely driven by reports suggesting a de-escalation or truce in trade disputes between the US and China. Reduced geopolitical and trade friction typically boosts investor confidence, potentially leading to increased investment in global markets, especially those with significant exposure to international trade.",
+        "theme": "Geopolitics",
+        "impact": "medium",
+        "affected": [
+          {
+            "ticker": "SPY",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "A reduction in US-China trade tensions generally improves overall market sentiment and benefits broad market indices."
+          },
+          {
+            "ticker": "QQQ",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "Technology stocks, often sensitive to global trade dynamics and supply chains, tend to benefit from reduced trade friction."
+          },
+          {
+            "ticker": "EEM",
+            "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "Emerging markets, particularly those with significant trade ties to China, often see improved sentiment and capital flows from trade de-escalation."
+          },
+          {
+            "ticker": "FXI",
+            "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "Chinese equities listed in Hong Kong are directly sensitive to US-China trade relations and would likely benefit from a truce."
+          },
+          {
+            "ticker": "TSLA",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "Tesla has significant sales and production in China, making it sensitive to US-China trade relations and potential tariffs."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Trade truce holds, easing immediate geopolitical risk",
+            "condition": "The reported truce is confirmed and holds, leading to a period of reduced trade friction and improved investor sentiment.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "most_likely",
+            "likelihood_pct": 60,
+            "tickers": [
+              {
+                "ticker": "SPY",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Reduced trade uncertainty provides a tailwind for broad market performance."
+              },
+              {
+                "ticker": "EEM",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Emerging markets often react positively to easing geopolitical tensions and improved trade outlooks."
+              },
+              {
+                "ticker": "TSLA",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Less trade friction can reduce concerns about tariffs and market access for companies with significant China operations."
+              }
+            ]
+          },
+          "upside": {
+            "label": "Trade truce leads to broader economic cooperation",
+            "condition": "The truce is followed by concrete steps towards resolving deeper trade issues and fostering increased economic collaboration between the US and China.",
+            "horizon": "next quarter",
+            "likelihood": "less_likely",
+            "likelihood_pct": 15,
+            "tickers": [
+              {
+                "ticker": "SPY",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Significant improvement in US-China relations could unlock substantial global growth opportunities."
+              },
+              {
+                "ticker": "FXI",
+                "direction": "benefits",
+                "expected_move": "large",
+                "reason": "Positive developments in US-China trade could lead to a significant rally in Chinese equities."
+              },
+              {
+                "ticker": "TSLA",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Improved trade relations could boost demand and reduce operational risks for Tesla in China."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Trade truce proves temporary, tensions re-emerge",
+            "condition": "The reported truce is short-lived, and new trade disputes or escalations emerge, reigniting market uncertainty.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "plausible",
+            "likelihood_pct": 25,
+            "tickers": [
+              {
+                "ticker": "SPY",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "Renewed trade tensions would likely dampen market sentiment and lead to risk-off trading."
+              },
+              {
+                "ticker": "EEM",
+                "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "Emerging markets are particularly vulnerable to disruptions in global trade and geopolitical instability."
+              },
+              {
+                "ticker": "VXX",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Increased geopolitical uncertainty and market volatility typically lead to a rise in volatility products."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_item": {
+        "source": "Investing.com Forex",
+        "title": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
+        "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+        "published": "2026-12-24 10:26:00",
+        "summary": ""
+      },
+      "card": {
+        "skip": false,
+        "skip_reason": "",
+        "plain_headline": "Yuan Gains as Trade Talk Optimism Boosts Markets",
+        "what_happened": "The Chinese Yuan saw gains as positive sentiment emerged from trade discussions, while the US Dollar remained strong due to persistent inflation concerns. This suggests a complex global economic picture where trade relations and domestic inflation are key drivers of currency movements.",
+        "what_happened_verbose": "The Chinese Yuan (CNY) strengthened against the US Dollar, a move attributed to improved sentiment stemming from trade negotiations. Simultaneously, the US Dollar held its ground, supported by ongoing concerns about sticky inflation in the United States. This indicates that while geopolitical or trade-related optimism can boost emerging market currencies like the Yuan, persistent domestic economic factors such as inflation continue to underpin the strength of the US Dollar.",
+        "theme": "FX",
+        "impact": "medium",
+        "affected": [
+          {
+            "ticker": "CYB",
+            "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "The Yuan's strength directly impacts the CYB, which tracks its performance against the US Dollar."
+          },
+          {
+            "ticker": "UUP",
+            "direction": "mixed",
+            "expected_move": "small",
+            "reason": "While the dollar held firm, the positive trade news could slightly temper its broad strength against all currencies."
+          },
+          {
+            "ticker": "EEM",
+            "direction": "benefits",
+            "expected_move": "small",
+            "reason": "Emerging markets, often sensitive to trade relations and global sentiment, may see a modest uplift."
+          }
+        ],
+        "scenarios": {
+          "base": {
+            "label": "Trade truce holds, inflation keeps dollar firm",
+            "condition": "Positive trade developments continue, but US inflation remains stubbornly high, forcing the Federal Reserve to maintain a hawkish stance.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "most_likely",
+            "likelihood_pct": 60,
+            "tickers": [
+              {
+                "ticker": "CYB",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Sustained positive trade sentiment would likely continue to support the Yuan."
+              },
+              {
+                "ticker": "UUP",
+                "direction": "benefits",
+                "expected_move": "small",
+                "reason": "Sticky US inflation would keep demand for the dollar elevated."
+              }
+            ]
+          },
+          "upside": {
+            "label": "Trade war escalates, dollar surges on safe haven",
+            "condition": "Trade tensions flare up significantly, leading investors to flee riskier assets and seek the safety of the US Dollar.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "less_likely",
+            "likelihood_pct": 20,
+            "tickers": [
+              {
+                "ticker": "UUP",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Geopolitical risk typically drives capital into US Dollar assets."
               },
               {
                 "ticker": "CYB",
                 "direction": "hurts",
                 "expected_move": "moderate",
-                "reason": "Capital flight would lead to a sharp depreciation of the Chinese Yuan."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "CNBC Economy",
-        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-        "published": "Fri, 18 Dec 2026 03:58:03 GMT",
-        "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "Japan's inflation rises, central bank hikes rates",
-        "what_happened": "Japan has raised its key interest rate to the highest level in 31 years as core inflation continues to climb. Headline inflation reached 2.5%, and a key measure excluding food and energy remained steady at 2.2%.",
-        "what_happened_verbose": "The Bank of Japan (BoJ) has increased its benchmark interest rate, marking a significant shift from its long-standing ultra-loose monetary policy. This move comes as Japan's core inflation rate has surged to 2.5%, its highest in a year, with the 'core-core' inflation metric (which strips out volatile fresh food and energy prices) holding firm at 2.2%. This indicates persistent price pressures beyond temporary factors, prompting the central bank to tighten policy to curb inflation and normalize its monetary stance.",
-        "theme": "Rates",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "EWJ",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "Higher interest rates can strengthen the Yen and make Japanese equities more attractive relative to fixed income, potentially benefiting the Japan ETF."
-          },
-          {
-            "ticker": "AFL",
-            "direction": "benefits",
-            "expected_move": "small",
-            "reason": "As a company with majority profits from Japan, AFL could benefit from a stronger Yen and a more stable economic environment driven by rate hikes."
-          },
-          {
-            "ticker": "TLT",
-            "direction": "hurts",
-            "expected_move": "small",
-            "reason": "Rising interest rates globally, including in Japan, generally put downward pressure on bond prices, especially longer-duration ones."
-          },
-          {
-            "ticker": "UUP",
-            "direction": "benefits",
-            "expected_move": "small",
-            "reason": "A move towards higher rates in Japan could strengthen the Yen relative to the US Dollar, potentially causing the Dollar Index to weaken slightly."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "BoJ continues gradual rate normalization",
-            "condition": "Inflation remains elevated but manageable, allowing the Bank of Japan to continue its gradual path of monetary policy normalization without triggering a recession.",
-            "horizon": "next 1-2 quarters",
-            "likelihood": "most_likely",
-            "likelihood_pct": 60,
-            "tickers": [
-              {
-                "ticker": "EWJ",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "A strengthening Yen and a more stable domestic economy would support Japanese equities."
+                "reason": "Escalating trade conflict would directly pressure the Yuan."
               },
               {
-                "ticker": "AFL",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Improved economic conditions in Japan would benefit companies with significant domestic operations."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Inflation accelerates, forcing faster rate hikes",
-            "condition": "Inflation proves more persistent than expected, forcing the Bank of Japan into more aggressive rate hikes, potentially leading to Yen strength.",
-            "horizon": "next 6 months",
-            "likelihood": "plausible",
-            "likelihood_pct": 30,
-            "tickers": [
-              {
-                "ticker": "EWJ",
-                "direction": "benefits",
-                "expected_move": "large",
-                "reason": "A significantly stronger Yen and potential capital repatriation could boost Japanese stocks."
-              },
-              {
-                "ticker": "UUP",
+                "ticker": "EEM",
                 "direction": "hurts",
                 "expected_move": "moderate",
-                "reason": "A strong Yen would likely lead to a weakening US Dollar."
+                "reason": "Emerging markets are highly vulnerable to increased global trade friction."
               }
             ]
           },
           "downside": {
-            "label": "Rate hikes trigger economic slowdown",
-            "condition": "The rate hikes lead to a significant slowdown in economic activity, potentially forcing the BoJ to reverse course or pause tightening.",
-            "horizon": "next 1-2 years",
-            "likelihood": "less_likely",
-            "likelihood_pct": 10,
+            "label": "Inflation cools, dollar weakens on Fed pivot hopes",
+            "condition": "US inflation data shows a significant and sustained decline, increasing expectations of a Federal Reserve rate cut sooner than anticipated.",
+            "horizon": "next 1-2 weeks",
+            "likelihood": "plausible",
+            "likelihood_pct": 20,
             "tickers": [
               {
-                "ticker": "EWJ",
+                "ticker": "UUP",
                 "direction": "hurts",
                 "expected_move": "moderate",
-                "reason": "A weakening economy and potential policy reversal would negatively impact Japanese equities."
+                "reason": "Lower inflation expectations reduce the appeal of holding US Dollar assets."
               },
               {
-                "ticker": "AFL",
-                "direction": "hurts",
+                "ticker": "CYB",
+                "direction": "benefits",
                 "expected_move": "small",
-                "reason": "Economic contraction in Japan would hurt domestic-focused businesses."
+                "reason": "A weaker dollar globally would generally benefit emerging market currencies."
               }
             ]
           }
@@ -659,598 +1625,119 @@
     },
     {
       "source_item": {
-        "source": "CNBC Economy",
-        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-        "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-        "published": "Thu, 17 Dec 2026 15:09:51 GMT",
-        "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029."
+        "source": "Investing.com Forex",
+        "title": "U.S. dollar firms after hotter-than-expected inflation data",
+        "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+        "published": "2026-12-23 22:29:26",
+        "summary": ""
       },
       "card": {
         "skip": false,
         "skip_reason": "",
-        "plain_headline": "ECB raises rates, sees inflation staying high for years",
-        "what_happened": "The European Central Bank (ECB) has followed the US Federal Reserve in raising interest rates. New projections show the ECB expects inflation to remain above its 2% target until 2029.",
-        "what_happened_verbose": "The European Central Bank has implemented another interest rate hike, aligning its policy with that of the US Federal Reserve. This move aims to combat persistent inflation within the Eurozone. However, the ECB's own macroeconomic forecasts indicate a challenging path ahead, predicting that inflation will average 3.1% in both 2026 and 2027. The central bank does not anticipate inflation returning to its long-term target of 2% until 2029, suggesting a prolonged period of elevated price pressures and potentially higher interest rates.",
+        "plain_headline": "US Dollar Surges on Higher-Than-Expected Inflation",
+        "what_happened": "The US Dollar strengthened significantly after inflation data came in hotter than economists predicted. This suggests that inflation pressures are more persistent than anticipated, potentially leading the Federal Reserve to keep interest rates higher for longer.",
+        "what_happened_verbose": "The US Dollar Index (DXY) saw a notable increase following the release of inflation statistics that exceeded market expectations. This 'hotter-than-expected' inflation data implies that the cost of goods and services is rising faster than anticipated. Consequently, investors anticipate that the Federal Reserve may need to maintain its current high interest rate policy or even implement further tightening measures to combat inflation, which typically makes the dollar more attractive.",
         "theme": "Rates",
-        "impact": "medium",
+        "impact": "high",
         "affected": [
           {
-            "ticker": "LQD",
-            "direction": "hurts",
-            "expected_move": "moderate",
-            "reason": "Higher interest rates from the ECB increase borrowing costs for corporations and put downward pressure on existing bond prices."
-          },
-          {
-            "ticker": "HYG",
-            "direction": "hurts",
-            "expected_move": "moderate",
-            "reason": "Increased borrowing costs and potential economic slowdown due to higher rates negatively impact higher-risk corporate bonds."
-          },
-          {
-            "ticker": "XLF",
+            "ticker": "UUP",
             "direction": "benefits",
+            "expected_move": "moderate",
+            "reason": "Higher interest rate expectations make the US Dollar more attractive to investors."
+          },
+          {
+            "ticker": "TIP",
+            "direction": "hurts",
             "expected_move": "small",
-            "reason": "Banks generally benefit from higher interest rate environments as it can increase net interest margins, though prolonged high rates can also slow loan growth."
+            "reason": "Higher inflation expectations can initially boost TIP prices, but persistent high rates could eventually dampen their appeal relative to nominal bonds."
           },
           {
             "ticker": "TLT",
             "direction": "hurts",
             "expected_move": "moderate",
-            "reason": "Higher rates set by major central banks like the ECB put upward pressure on global bond yields, negatively impacting long-duration Treasuries."
+            "reason": "Higher interest rate expectations lead to lower bond prices, especially for long-duration Treasuries."
+          },
+          {
+            "ticker": "GLD",
+            "direction": "hurts",
+            "expected_move": "small",
+            "reason": "Higher real interest rates increase the opportunity cost of holding non-yielding gold."
           }
         ],
         "scenarios": {
           "base": {
-            "label": "ECB achieves soft landing with gradual inflation decline",
-            "condition": "The ECB's rate hikes successfully cool inflation without causing a severe recession, and inflation gradually trends towards the 2% target by the end of the decade.",
-            "horizon": "next 1-2 years",
+            "label": "Inflation stays high, Fed holds rates steady",
+            "condition": "Inflation data continues to show elevated levels, reinforcing the Federal Reserve's stance of keeping interest rates at current levels for an extended period.",
+            "horizon": "next 1-2 weeks",
             "likelihood": "most_likely",
-            "likelihood_pct": 50,
+            "likelihood_pct": 55,
             "tickers": [
               {
-                "ticker": "XLF",
+                "ticker": "UUP",
                 "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Banks benefit from higher net interest margins in a stable rate environment."
+                "expected_move": "moderate",
+                "reason": "Sustained high inflation supports a 'higher for longer' rate narrative, benefiting the dollar."
               },
               {
-                "ticker": "LQD",
+                "ticker": "TLT",
                 "direction": "hurts",
-                "expected_move": "small",
-                "reason": "Gradual rate increases and controlled inflation would lead to moderate pressure on investment-grade bonds."
+                "expected_move": "moderate",
+                "reason": "The prospect of prolonged high rates weighs on long-term bond prices."
               }
             ]
           },
           "upside": {
-            "label": "Inflation proves stubborn, requiring more aggressive ECB action",
-            "condition": "Inflation remains stubbornly high, forcing the ECB to implement further significant rate hikes and maintain restrictive policy for an extended period.",
-            "horizon": "next 1-2 years",
-            "likelihood": "plausible",
-            "likelihood_pct": 35,
+            "label": "Inflation accelerates, Fed hikes rates again",
+            "condition": "Subsequent inflation reports show an acceleration, forcing the Federal Reserve to consider another interest rate hike to regain control.",
+            "horizon": "next quarter",
+            "likelihood": "less_likely",
+            "likelihood_pct": 15,
             "tickers": [
               {
-                "ticker": "HYG",
-                "direction": "hurts",
-                "expected_move": "moderate",
-                "reason": "Aggressive rate hikes increase default risk for high-yield issuers."
+                "ticker": "UUP",
+                "direction": "benefits",
+                "expected_move": "large",
+                "reason": "An unexpected rate hike would significantly boost the dollar's appeal."
               },
               {
                 "ticker": "TLT",
                 "direction": "hurts",
                 "expected_move": "large",
-                "reason": "Sustained high rates would significantly depress long-term bond prices."
+                "reason": "A surprise rate hike would severely impact long-duration bond prices."
+              },
+              {
+                "ticker": "HYG",
+                "direction": "hurts",
+                "expected_move": "moderate",
+                "reason": "Higher rates increase borrowing costs and default risk for high-yield issuers."
               }
             ]
           },
           "downside": {
-            "label": "ECB's hikes trigger deep recession",
-            "condition": "The cumulative effect of rate hikes leads to a sharp economic contraction in the Eurozone, potentially forcing the ECB to cut rates sooner than expected.",
-            "horizon": "next 6-12 months",
-            "likelihood": "less_likely",
-            "likelihood_pct": 15,
-            "tickers": [
-              {
-                "ticker": "XLF",
-                "direction": "mixed",
-                "expected_move": "small",
-                "reason": "Recessionary fears could hurt bank profitability, but potential rate cuts might offer some relief."
-              },
-              {
-                "ticker": "LQD",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "If a recession leads to expectations of future rate cuts, investment-grade bonds could see some price appreciation."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "MarketWatch Top",
-        "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
-        "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 12:36:00 GMT",
-        "summary": "The health insurer’s stock has soared 65% so far this year. Will 2027 be another banner year?"
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "Humana stock jumps on Medicare Advantage strength",
-        "what_happened": "Humana's stock has seen a significant surge of 65% this year, largely driven by its performance in the Medicare Advantage program. The company is now looking towards 2027 to see if this strong momentum can continue.",
-        "what_happened_verbose": "Humana, a major health insurer focused on the Medicare Advantage program, has experienced a remarkable 65% increase in its stock price year-to-date. This growth is primarily attributed to the success and expansion of its Medicare Advantage offerings. Investors are now closely watching to see if this positive trend will persist into 2027, a key period for healthcare policy and insurer performance.",
-        "theme": "Healthcare",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "HUM",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "The news directly highlights the strong performance and positive outlook for Humana's core Medicare Advantage business, which is a primary driver of its stock price."
-          },
-          {
-            "ticker": "UNH",
-            "direction": "mixed",
-            "expected_move": "small",
-            "reason": "As a major health insurer also exposed to Medicare Advantage, UNH could see some benefit from positive sector sentiment, but the story is specific to Humana's performance."
-          },
-          {
-            "ticker": "ELV",
-            "direction": "mixed",
-            "expected_move": "small",
-            "reason": "ELV, another large health insurer, operates in a similar regulatory environment and could be indirectly affected by positive trends in Medicare Advantage, though the news is specific to HUM."
-          },
-          {
-            "ticker": "CVS",
-            "direction": "mixed",
-            "expected_move": "small",
-            "reason": "CVS, with its Aetna insurance arm, also participates in Medicare Advantage and could see some spillover from positive sector news, but the direct impact is limited."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "Continued Medicare Advantage strength and stable policy",
-            "condition": "Medicare Advantage enrollment and reimbursement rates remain favorable, and regulatory policy is stable.",
-            "horizon": "next year",
-            "likelihood": "most_likely",
-            "likelihood_pct": 60,
-            "tickers": [
-              {
-                "ticker": "HUM",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Sustained positive trends in its core business will likely drive further stock appreciation."
-              },
-              {
-                "ticker": "UNH",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Positive sector sentiment and stable policy will benefit other large Medicare Advantage players."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Unexpected policy tailwinds or strong enrollment growth",
-            "condition": "Favorable changes in Medicare Advantage policy or significantly higher than expected enrollment growth.",
-            "horizon": "next year",
-            "likelihood": "less_likely",
-            "likelihood_pct": 20,
-            "tickers": [
-              {
-                "ticker": "HUM",
-                "direction": "benefits",
-                "expected_move": "large",
-                "reason": "Unexpected positive policy shifts or demand surges could lead to outsized stock gains."
-              }
-            ]
-          },
-          "downside": {
-            "label": "Adverse policy changes or rising healthcare costs",
-            "condition": "Negative changes in Medicare Advantage reimbursement rates or unexpected increases in healthcare costs impacting profitability.",
-            "horizon": "next year",
-            "likelihood": "plausible",
-            "likelihood_pct": 20,
-            "tickers": [
-              {
-                "ticker": "HUM",
-                "direction": "hurts",
-                "expected_move": "moderate",
-                "reason": "Policy headwinds or cost pressures could significantly impact earnings and stock price."
-              },
-              {
-                "ticker": "UNH",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "Negative sector-wide policy or cost trends would affect all major health insurers."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "MarketWatch Top",
-        "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-        "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 12:31:00 GMT",
-        "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year."
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "Moderna cancer vaccine decision looms",
-        "what_happened": "Moderna's stock is a top performer this year, and investors are now focused on a key regulatory decision for its personalized cancer vaccine. U.S. regulators are expected to rule on its approval by June of next year.",
-        "what_happened_verbose": "Biotech firm Moderna has been a standout performer in the S&P 500 this year, with its stock price showing significant gains. The market's attention is now shifting to a critical catalyst: the potential approval of its experimental personalized cancer vaccine. The U.S. Food and Drug Administration (FDA) is anticipated to make a decision on this groundbreaking therapy by June of next year, which could be a major driver for the company's future growth.",
-        "theme": "Healthcare",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "MRNA",
-            "direction": "benefits",
-            "expected_move": "large",
-            "reason": "The potential approval of its novel cancer vaccine is a significant catalyst that could dramatically increase Moderna's revenue and market valuation."
-          },
-          {
-            "ticker": "LLY",
-            "direction": "mixed",
-            "expected_move": "small",
-            "reason": "While not directly involved, positive developments in novel therapies like cancer vaccines can sometimes create broader investor interest in innovative healthcare companies."
-          },
-          {
-            "ticker": "NVO",
-            "direction": "mixed",
-            "expected_move": "small",
-            "reason": "Similar to LLY, positive breakthroughs in advanced medical treatments can sometimes lift sentiment for other large pharmaceutical and biotech firms."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "Vaccine approval and successful market launch",
-            "condition": "The personalized cancer vaccine receives regulatory approval and demonstrates strong efficacy and adoption in the market.",
-            "horizon": "next 1-2 years",
-            "likelihood": "most_likely",
-            "likelihood_pct": 55,
-            "tickers": [
-              {
-                "ticker": "MRNA",
-                "direction": "benefits",
-                "expected_move": "large",
-                "reason": "Approval and successful commercialization of a novel cancer therapy would be a major revenue driver."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Faster approval and broader indication",
-            "condition": "The vaccine is approved ahead of schedule and/or receives approval for a wider range of cancer types.",
-            "horizon": "next 1-2 years",
-            "likelihood": "less_likely",
-            "likelihood_pct": 15,
-            "tickers": [
-              {
-                "ticker": "MRNA",
-                "direction": "benefits",
-                "expected_move": "large",
-                "reason": "Accelerated approval or expanded indications would significantly boost growth prospects."
-              }
-            ]
-          },
-          "downside": {
-            "label": "Delayed approval or disappointing trial results",
-            "condition": "Regulatory delays, requests for more data, or disappointing results from ongoing trials for the cancer vaccine.",
-            "horizon": "next 1-2 years",
-            "likelihood": "plausible",
-            "likelihood_pct": 30,
-            "tickers": [
-              {
-                "ticker": "MRNA",
-                "direction": "hurts",
-                "expected_move": "moderate",
-                "reason": "Failure to gain approval or negative trial news would significantly impact the stock."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "MarketWatch Top",
-        "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-        "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 12:20:00 GMT",
-        "summary": "With exports to Asia  of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S.  is good news for the California-headquartered chip designer."
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "SpaceX buys Nvidia chips, Wall Street wary",
-        "what_happened": "Elon Musk's SpaceX is reportedly purchasing a massive $250 billion worth of chips from Nvidia. While this deal is good news for Nvidia, especially with reshoring revenue to the U.S., Wall Street is not yet celebrating.",
-        "what_happened_verbose": "SpaceX, the aerospace company led by Elon Musk, is reportedly set to acquire $250 billion in advanced chips from Nvidia. These high-performance graphics processing units (GPUs) are crucial for artificial intelligence (AI) development and likely for SpaceX's ambitious projects. For Nvidia, this deal signifies a substantial order and a potential boost to its U.S.-based revenue, especially amid scrutiny of exports to Asia. However, Wall Street's muted reaction suggests concerns about the deal's execution, long-term implications, or perhaps broader market sentiment towards such large, forward-looking commitments.",
-        "theme": "AI Infra",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "NVDA",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "This massive reported order directly benefits Nvidia by securing a huge future customer and revenue stream for its AI chips."
-          },
-          {
-            "ticker": "XLK",
-            "direction": "benefits",
-            "expected_move": "small",
-            "reason": "A large deal for a key AI chip provider like Nvidia can provide a positive signal for the broader technology sector, particularly semiconductor companies."
-          },
-          {
-            "ticker": "TSM",
-            "direction": "mixed",
-            "expected_move": "small",
-            "reason": "While Nvidia is the direct beneficiary, TSM, as a key foundry partner for advanced chips, could see indirect benefits if demand for these chips continues to grow."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "Deal execution and sustained AI demand",
-            "condition": "SpaceX successfully integrates the chips and continues its AI development, and overall demand for AI infrastructure remains strong.",
-            "horizon": "next 1-3 years",
-            "likelihood": "most_likely",
-            "likelihood_pct": 60,
-            "tickers": [
-              {
-                "ticker": "NVDA",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Successful execution of this large order will be a significant driver of Nvidia's revenue growth."
-              },
-              {
-                "ticker": "XLK",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Continued strong demand for AI hardware will support the broader tech sector."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Accelerated AI adoption and new applications",
-            "condition": "SpaceX finds new, high-impact applications for the AI chips, driving even faster adoption and potentially larger future orders.",
-            "horizon": "next 1-3 years",
-            "likelihood": "plausible",
-            "likelihood_pct": 25,
-            "tickers": [
-              {
-                "ticker": "NVDA",
-                "direction": "benefits",
-                "expected_move": "large",
-                "reason": "Breakthroughs in AI applications driven by these chips could lead to exponential growth for Nvidia."
-              }
-            ]
-          },
-          "downside": {
-            "label": "Execution challenges or shifting AI priorities",
-            "condition": "SpaceX faces significant technical hurdles in integrating the chips, or its strategic priorities shift away from this level of AI investment.",
-            "horizon": "next 1-3 years",
-            "likelihood": "less_likely",
-            "likelihood_pct": 15,
-            "tickers": [
-              {
-                "ticker": "NVDA",
-                "direction": "hurts",
-                "expected_move": "moderate",
-                "reason": "Failure to execute or a significant shift in demand from a major customer like SpaceX would impact Nvidia's outlook."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "Investing.com",
-        "title": "BofA’s Top Picks for 2027 have Growth, Deal Firepower and a Dash of Takeover Buzz",
-        "link": "https://www.investing.com/news/stock-market-news/bofas-top-picks-for-2027-have-growth-deal-firepower-and-a-dash-of-takeover-buzz-5102252",
-        "published": "2026-12-23 12:24:00",
-        "summary": ""
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "Bank of America names top stock picks for 2027",
-        "what_happened": "Bank of America (BofA) has identified its top stock picks for the year 2027. These selections are based on companies possessing strong growth potential, the capacity for mergers and acquisitions, and a certain level of takeover appeal.",
-        "what_happened_verbose": "Bank of America's equity strategists have put together a list of their favorite stocks expected to perform well by 2027. The criteria for these picks include companies with robust revenue and earnings growth prospects, a strong position to engage in mergers and acquisitions (M&A) either as a buyer or a target, and companies that are generating buzz in the market, potentially due to takeover rumors or innovative business models.",
-        "theme": "Financials",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "BAC",
-            "direction": "benefits",
-            "expected_move": "small",
-            "reason": "As a major financial institution, BofA's research and recommendations can influence market sentiment and potentially drive trading activity in the stocks they highlight, benefiting their own research division."
-          },
-          {
-            "ticker": "XLF",
-            "direction": "benefits",
-            "expected_move": "small",
-            "reason": "Positive stock picks from a large bank like BofA can contribute to overall positive sentiment within the financial sector, potentially lifting related ETFs."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "BofA picks perform as expected, driving moderate gains",
-            "condition": "The selected companies demonstrate consistent growth and meet BofA's criteria over the next few years.",
-            "horizon": "next 1-2 years",
-            "likelihood": "most_likely",
-            "likelihood_pct": 60,
-            "tickers": [
-              {
-                "ticker": "BAC",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Positive analyst reports from BofA can boost its reputation and potentially its stock price."
-              },
-              {
-                "ticker": "XLF",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "If BofA's picks are strong performers, it could signal a positive outlook for the broader financial sector."
-              }
-            ]
-          },
-          "upside": {
-            "label": "BofA's top picks become market outperformers",
-            "condition": "Several of BofA's top picks experience significant outperformance due to unexpected growth or successful M&A activity.",
-            "horizon": "next 1-2 years",
-            "likelihood": "plausible",
-            "likelihood_pct": 30,
-            "tickers": [
-              {
-                "ticker": "BAC",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Strong performance of its recommendations would enhance BofA's credibility and potentially attract more investment."
-              },
-              {
-                "ticker": "XLF",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Broad sector outperformance driven by BofA's successful picks could lift the financial sector ETF."
-              }
-            ]
-          },
-          "downside": {
-            "label": "BofA's top picks underperform expectations",
-            "condition": "The companies selected by BofA fail to meet growth targets or face unexpected headwinds.",
-            "horizon": "next 1-2 years",
-            "likelihood": "less_likely",
-            "likelihood_pct": 10,
-            "tickers": [
-              {
-                "ticker": "BAC",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "A consistent track record of poor recommendations could damage BofA's reputation."
-              },
-              {
-                "ticker": "XLF",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "Underperformance of key financial sector stocks highlighted by BofA could negatively impact the sector ETF."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "Investing.com",
-        "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
-        "link": "https://www.investing.com/news/stock-market-news/pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions-5102250",
-        "published": "2026-12-23 12:18:21",
-        "summary": ""
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "Pakistan airstrike in Afghanistan sparks tensions",
-        "what_happened": "Pakistan conducted an airstrike inside Afghanistan, resulting in the deaths of at least 12 people, according to the Taliban. This action occurred amid heightened tensions related to mine attacks.",
-        "what_happened_verbose": "Reports indicate that Pakistan launched an airstrike targeting a location within Afghanistan, which the Taliban government claims killed 12 individuals. The incident escalates existing tensions between the two neighboring countries, particularly concerning cross-border security and alleged militant activities. The airstrike follows a period of heightened friction, including recent mine attacks.",
-        "theme": "Geopolitics",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "EEM",
-            "direction": "hurts",
-            "expected_move": "small",
-            "reason": "Increased geopolitical instability in a region covered by emerging market ETFs can lead to investor caution and potentially affect fund performance."
-          },
-          {
-            "ticker": "FXI",
-            "direction": "mixed",
-            "expected_move": "small",
-            "reason": "While not directly in China, regional instability can sometimes spill over into broader emerging market sentiment, potentially affecting investor flows into China-focused ETFs."
-          },
-          {
-            "ticker": "UUP",
-            "direction": "benefits",
-            "expected_move": "small",
-            "reason": "Geopolitical tensions often lead investors to seek safe-haven assets, which can include the US dollar, strengthening UUP."
-          },
-          {
-            "ticker": "GLD",
-            "direction": "benefits",
-            "expected_move": "small",
-            "reason": "Heightened global uncertainty and geopolitical risks typically increase demand for gold as a safe-haven asset."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "Tensions remain elevated but contained regionally",
-            "condition": "The airstrike leads to diplomatic exchanges but does not result in a significant escalation of conflict or broader regional instability.",
+            "label": "Inflation cools unexpectedly, Fed signals cuts",
+            "condition": "Future inflation reports show a sharp and unexpected decline, prompting the Federal Reserve to signal a potential pivot towards rate cuts.",
             "horizon": "next 1-2 weeks",
-            "likelihood": "most_likely",
-            "likelihood_pct": 55,
+            "likelihood": "plausible",
+            "likelihood_pct": 30,
             "tickers": [
-              {
-                "ticker": "EEM",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "Minor regional instability may cause a slight dip in emerging market sentiment."
-              },
               {
                 "ticker": "UUP",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Safe-haven demand for USD may see a modest increase."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Escalation of conflict leads to broader regional instability",
-            "condition": "The airstrike triggers retaliatory actions, leading to a more significant military confrontation or wider regional involvement.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "less_likely",
-            "likelihood_pct": 15,
-            "tickers": [
-              {
-                "ticker": "EEM",
                 "direction": "hurts",
                 "expected_move": "moderate",
-                "reason": "Significant regional conflict would likely cause a sharp sell-off in emerging markets."
+                "reason": "Expectations of rate cuts would diminish the dollar's attractiveness."
+              },
+              {
+                "ticker": "TLT",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Lower rate expectations would boost the prices of existing long-duration bonds."
               },
               {
                 "ticker": "GLD",
                 "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "A major geopolitical crisis would likely drive significant inflows into gold."
-              },
-              {
-                "ticker": "VXX",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Increased geopolitical risk typically leads to higher market volatility."
-              }
-            ]
-          },
-          "downside": {
-            "label": "De-escalation and diplomatic resolution",
-            "condition": "Both sides engage in de-escalation efforts, leading to a diplomatic resolution and reduced tensions.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "plausible",
-            "likelihood_pct": 30,
-            "tickers": [
-              {
-                "ticker": "EEM",
-                "direction": "benefits",
                 "expected_move": "small",
-                "reason": "Reduced geopolitical risk could improve sentiment towards emerging markets."
-              },
-              {
-                "ticker": "UUP",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "Decreased safe-haven demand could lead to a slight weakening of the US dollar."
+                "reason": "Lower real rates make non-yielding gold more attractive."
               }
             ]
           }
@@ -1259,338 +1746,95 @@
     },
     {
       "source_item": {
-        "source": "Investing.com",
-        "title": "Why is Xerox stock surging today?",
-        "link": "https://www.investing.com/news/stock-market-news/why-is-xerox-stock-surging-today-93CH-5102238",
-        "published": "2026-12-23 12:10:39",
+        "source": "Investing.com Forex",
+        "title": "Latin American currencies mixed as inflation pressures persist",
+        "link": "https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
+        "published": "2026-12-23 16:03:48",
         "summary": ""
       },
       "card": {
         "skip": false,
         "skip_reason": "",
-        "plain_headline": "Xerox stock surges on unknown catalyst",
-        "what_happened": "Shares of Xerox experienced a significant surge in trading volume and price today. The specific reason for this sharp increase was not immediately clear from the news.",
-        "what_happened_verbose": "Xerox's stock price saw a notable jump today, accompanied by an increase in trading activity. While the company is known for its document technology and services, the catalyst for this sudden upward movement in its stock was not explicitly detailed in the initial reports. Such surges can sometimes be driven by unconfirmed rumors, analyst upgrades, or broader market trends affecting companies in its sector.",
-        "theme": "Other",
-        "impact": "low",
+        "plain_headline": "Latin American Currencies Mixed Amid Inflation Woes",
+        "what_happened": "Currencies in Latin America showed mixed performance as persistent inflation pressures continue to affect the region. This indicates that while some economies might be showing resilience, the overarching challenge of rising prices is creating divergence in currency values.",
+        "what_happened_verbose": "The foreign exchange markets for Latin American currencies displayed a mixed trend, with some appreciating while others depreciated. This volatility is largely attributed to ongoing inflation pressures within these economies. High inflation can erode purchasing power and make a country's assets less attractive to foreign investors, leading to currency weakness, while other countries might be implementing effective monetary policies or benefiting from specific economic factors that support their currencies.",
+        "theme": "FX",
+        "impact": "medium",
         "affected": [
           {
-            "ticker": "XLF",
+            "ticker": "SAN",
             "direction": "mixed",
-            "expected_move": "small",
-            "reason": "While Xerox is not a direct financial institution, its stock movement is part of the broader financial sector's daily activity, which can have a marginal impact on sector ETFs."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "Surge attributed to short-term market noise or rumors",
-            "condition": "The stock price increase is not backed by fundamental news and the surge fades as quickly as it appeared.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "most_likely",
-            "likelihood_pct": 60,
-            "tickers": [
-              {
-                "ticker": "XLF",
-                "direction": "mixed",
-                "expected_move": "small",
-                "reason": "A temporary surge in a single stock within the financial sector is unlikely to have a lasting impact on the broader ETF."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Surge driven by positive, undisclosed fundamental news",
-            "condition": "The stock jump is a precursor to a significant positive announcement from Xerox, such as a new contract or a successful product launch.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "less_likely",
-            "likelihood_pct": 20,
-            "tickers": [
-              {
-                "ticker": "XLF",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Positive news from a company within the financial sector could provide a minor boost to the sector ETF."
-              }
-            ]
-          },
-          "downside": {
-            "label": "Surge is a short-lived anomaly, followed by a price correction",
-            "condition": "The stock price retraces its gains as the market realizes there is no underlying positive catalyst.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "plausible",
-            "likelihood_pct": 20,
-            "tickers": [
-              {
-                "ticker": "XLF",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "A sharp reversal in a component stock could lead to a minor negative impact on the financial sector ETF."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "Investing.com",
-        "title": "Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
-        "link": "https://www.investing.com/news/stock-market-news/citi-sees-anthropic-revenue-topping-1-trillion-by-2031-backs-185-target-5102235",
-        "published": "2026-12-23 12:09:22",
-        "summary": ""
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "Citi projects Anthropic revenue to exceed $1 trillion by 2031",
-        "what_happened": "Citigroup analysts have issued a bullish forecast for AI company Anthropic, projecting its revenue to surpass $1 trillion by 2031. They also reiterated a $185 price target for the company.",
-        "what_happened_verbose": "Citigroup's research division has released a highly optimistic outlook for Anthropic, a prominent artificial intelligence company. Analysts predict that Anthropic's revenue will grow exponentially, reaching over $1 trillion annually by the year 2031. This forecast is supported by a reiterated price target of $185, suggesting strong confidence in the company's future growth and market position within the rapidly expanding AI sector.",
-        "theme": "AI Infra",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "AVGO",
-            "direction": "benefits",
             "expected_move": "moderate",
-            "reason": "Companies like Anthropic, which are expected to generate massive revenue in AI, are significant customers for semiconductor and infrastructure software providers like Broadcom."
-          },
-          {
-            "ticker": "XLK",
-            "direction": "benefits",
-            "expected_move": "small",
-            "reason": "A strong positive outlook for a major AI player like Anthropic can boost sentiment for the entire technology sector, benefiting the tech sector ETF."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "Anthropic achieves strong growth, meeting Citi's projections",
-            "condition": "Anthropic continues to innovate and capture market share in the AI space, with its revenue trajectory aligning with Citi's $1 trillion forecast.",
-            "horizon": "next 1-2 years",
-            "likelihood": "plausible",
-            "likelihood_pct": 40,
-            "tickers": [
-              {
-                "ticker": "AVGO",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Continued demand from rapidly growing AI companies like Anthropic will drive revenue for AVGO's AI chip solutions."
-              },
-              {
-                "ticker": "XLK",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Positive analyst reports on key AI players can lift overall tech sector sentiment."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Anthropic significantly exceeds $1 trillion revenue target",
-            "condition": "Anthropic experiences even faster growth than projected, potentially through breakthrough AI advancements or strategic partnerships, leading to revenue well beyond $1 trillion.",
-            "horizon": "next 1-2 years",
-            "likelihood": "less_likely",
-            "likelihood_pct": 20,
-            "tickers": [
-              {
-                "ticker": "AVGO",
-                "direction": "large",
-                "expected_move": "large",
-                "reason": "Exponential growth from Anthropic would create massive demand for AVGO's custom AI hardware, significantly boosting its revenue."
-              },
-              {
-                "ticker": "XLK",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Exceptional performance by a leading AI company would strongly signal a bull market for the entire tech sector."
-              }
-            ]
-          },
-          "downside": {
-            "label": "Anthropic faces intense competition and slower growth",
-            "condition": "The AI market becomes more competitive than anticipated, or Anthropic faces challenges in scaling its technology, leading to revenue falling short of projections.",
-            "horizon": "next 1-2 years",
-            "likelihood": "most_likely",
-            "likelihood_pct": 40,
-            "tickers": [
-              {
-                "ticker": "AVGO",
-                "direction": "mixed",
-                "expected_move": "small",
-                "reason": "Slower growth from major AI clients like Anthropic could temper demand for AVGO's AI infrastructure solutions."
-              },
-              {
-                "ticker": "XLK",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "Disappointment in a key AI player's growth could lead to a reassessment of valuations across the tech sector."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "Investing.com Forex",
-        "title": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
-        "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060",
-        "published": "2026-12-23 10:01:16",
-        "summary": ""
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "Pound Falls as Dollar Strengthens Ahead of US Inflation Data",
-        "what_happened": "The British Pound weakened against the US Dollar as investors braced for key US inflation data. A stronger dollar typically puts downward pressure on other currencies.",
-        "what_happened_verbose": "The British Pound (GBP) saw a decline in its value relative to the US Dollar (USD). This movement occurred as traders awaited the release of important US inflation statistics. When the US Dollar strengthens, as indicated by the US Dollar Index (DXY), it often makes other currencies, like the Pound, appear more expensive for holders of dollars, leading to a sell-off. This anticipation of inflation data can cause currency markets to become volatile.",
-        "theme": "FX",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "UUP",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "The US Dollar Index (UUP) benefits from a strengthening dollar as it tracks the DXY's performance against major currencies."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "Inflation data meets expectations, dollar holds gains",
-            "condition": "US inflation figures are released in line with market forecasts, and the Federal Reserve's stance on interest rates remains unchanged.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "most_likely",
-            "likelihood_pct": 50,
-            "tickers": [
-              {
-                "ticker": "UUP",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "A stable dollar environment post-data release supports UUP."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Higher inflation data boosts dollar further",
-            "condition": "US inflation data comes in hotter than expected, increasing expectations for continued hawkish monetary policy from the Fed.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "plausible",
-            "likelihood_pct": 30,
-            "tickers": [
-              {
-                "ticker": "UUP",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Higher inflation expectations typically lead to a stronger dollar as rates are expected to stay higher for longer."
-              }
-            ]
-          },
-          "downside": {
-            "label": "Lower inflation data weakens dollar",
-            "condition": "US inflation data shows a significant slowdown, leading markets to anticipate earlier or faster interest rate cuts by the Federal Reserve.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "less_likely",
-            "likelihood_pct": 20,
-            "tickers": [
-              {
-                "ticker": "UUP",
-                "direction": "hurts",
-                "expected_move": "moderate",
-                "reason": "Lower inflation reduces the need for high interest rates, weakening the dollar."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "Investing.com Forex",
-        "title": "Asian currencies retreat as dollar firms ahead of U.S. inflation data",
-        "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-        "published": "2026-12-23 08:49:38",
-        "summary": ""
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "Asian Currencies Decline as Dollar Strengthens",
-        "what_happened": "Asian currencies weakened against a strengthening US Dollar as investors awaited US inflation data. A stronger dollar makes it more expensive for countries to import goods priced in dollars and can signal capital outflows from emerging markets.",
-        "what_happened_verbose": "Several Asian currencies experienced a decline in value relative to the US Dollar. This trend is often driven by a strengthening dollar, which can be caused by factors like anticipation of strong US economic data or rising US interest rates. For Asian economies, a stronger dollar can increase the cost of imported goods, particularly commodities like oil, and may lead to capital flowing out of emerging markets in Asia and into US assets, further pressuring local currencies.",
-        "theme": "FX",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "UUP",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "The US Dollar Index (UUP) benefits from a strengthening dollar against a basket of major currencies, including those in Asia."
+            "reason": "As a major bank with significant operations in Latin America (Brazil, Mexico), its performance can be influenced by regional currency movements and economic stability."
           },
           {
             "ticker": "EEM",
-            "direction": "hurts",
+            "direction": "mixed",
             "expected_move": "small",
-            "reason": "Emerging market currencies often weaken when the US dollar strengthens, negatively impacting the value of assets held in those currencies within the EEM ETF."
+            "reason": "Emerging market ETFs often have exposure to Latin American economies, and mixed currency performance can lead to varied returns."
           }
         ],
         "scenarios": {
           "base": {
-            "label": "Dollar strength persists moderately on data",
-            "condition": "US inflation data is in line with expectations, leading to continued moderate strength in the dollar without significant shifts in global risk appetite.",
+            "label": "Inflation persists, some countries manage better",
+            "condition": "Inflation remains a challenge across Latin America, but individual countries implement differentiated policies, leading to varied currency outcomes.",
             "horizon": "next 1-2 weeks",
             "likelihood": "most_likely",
             "likelihood_pct": 50,
             "tickers": [
               {
-                "ticker": "UUP",
-                "direction": "benefits",
+                "ticker": "SAN",
+                "direction": "mixed",
                 "expected_move": "small",
-                "reason": "Moderate dollar strength supports UUP."
+                "reason": "The bank's diverse regional exposure means some operations might outperform others, leading to a mixed impact."
               },
               {
                 "ticker": "EEM",
-                "direction": "hurts",
+                "direction": "mixed",
                 "expected_move": "small",
-                "reason": "Continued dollar strength puts mild pressure on emerging market currencies."
+                "reason": "Mixed currency performance within emerging markets will lead to a blended ETF return."
               }
             ]
           },
           "upside": {
-            "label": "Strong dollar rally on inflation surprise",
-            "condition": "US inflation data significantly exceeds expectations, prompting a strong rally in the dollar and a risk-off sentiment globally.",
+            "label": "Inflation controlled, regional growth accelerates",
+            "condition": "Several key Latin American economies successfully curb inflation and experience a synchronized economic growth spurt, boosting their currencies.",
+            "horizon": "next quarter",
+            "likelihood": "less_likely",
+            "likelihood_pct": 20,
+            "tickers": [
+              {
+                "ticker": "SAN",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Improved economic conditions and stronger currencies in its key markets would benefit the bank."
+              },
+              {
+                "ticker": "EEM",
+                "direction": "benefits",
+                "expected_move": "moderate",
+                "reason": "Broad-based strength in Latin American currencies would lift emerging market performance."
+              }
+            ]
+          },
+          "downside": {
+            "label": "Inflation spikes, regional instability increases",
+            "condition": "Inflationary pressures intensify across Latin America, leading to increased economic and political instability, which weakens regional currencies.",
             "horizon": "next 1-2 weeks",
             "likelihood": "plausible",
             "likelihood_pct": 30,
             "tickers": [
               {
-                "ticker": "UUP",
-                "direction": "benefits",
+                "ticker": "SAN",
+                "direction": "hurts",
                 "expected_move": "moderate",
-                "reason": "A significant dollar rally would boost UUP."
+                "reason": "Widespread currency depreciation and economic instability would negatively impact the bank's regional operations."
               },
               {
                 "ticker": "EEM",
                 "direction": "hurts",
                 "expected_move": "moderate",
-                "reason": "A strong dollar and risk-off sentiment would likely cause a larger decline in emerging market assets."
-              }
-            ]
-          },
-          "downside": {
-            "label": "Dollar retreats on softer inflation",
-            "condition": "US inflation data comes in softer than expected, leading to a dollar pullback and improved risk sentiment.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "less_likely",
-            "likelihood_pct": 20,
-            "tickers": [
-              {
-                "ticker": "UUP",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "A weaker dollar would negatively impact UUP."
-              },
-              {
-                "ticker": "EEM",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "A weaker dollar and improved risk sentiment would likely benefit emerging market currencies."
+                "reason": "Significant weakness in Latin American currencies would drag down the emerging markets ETF."
               }
             ]
           }
@@ -1600,209 +1844,70 @@
     {
       "source_item": {
         "source": "Investing.com Forex",
-        "title": "Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
-        "link": "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973",
-        "published": "2026-12-23 06:49:20",
+        "title": "How Citi sees the U.S. dollar trading next",
+        "link": "https://www.investing.com/news/forex-news/how-citi-sees-the-us-dollar-trading-next-5102550",
+        "published": "2026-12-23 15:06:18",
         "summary": ""
       },
       "card": {
         "skip": false,
         "skip_reason": "",
-        "plain_headline": "KKR Takes Perpetual to Court Over Deal Collapse",
-        "what_happened": "Investment firm KKR is suing Australian asset manager Perpetual after a A$2.18 billion deal to acquire Perpetual's wealth unit was terminated. This legal action follows Perpetual's decision to scrap the sale.",
-        "what_happened_verbose": "Global alternative asset manager KKR has initiated legal proceedings against Australian financial services company Perpetual. The lawsuit stems from the collapse of a A$2.18 billion (approximately $1.4 billion USD) deal for KKR to acquire Perpetual's wealth management arm. Perpetual terminated the agreement, leading KKR to seek damages and pursue legal recourse for what it claims is a breach of contract.",
-        "theme": "Financials",
-        "impact": "medium",
+        "plain_headline": "Citi's Outlook on US Dollar Trading Strategy",
+        "what_happened": "Citigroup has outlined its strategy for trading the US Dollar in the near future. This analysis likely focuses on key economic indicators and central bank policies that could influence the dollar's direction.",
+        "what_happened_verbose": "Leading financial institution Citigroup has shared its perspective on how the US Dollar is expected to perform and how traders should position themselves. Their outlook typically considers macroeconomic factors such as inflation, interest rate differentials between countries, and the monetary policy decisions of the Federal Reserve. Understanding these institutional views can provide valuable insights into potential market movements for the dollar.",
+        "theme": "FX",
+        "impact": "low",
         "affected": [
           {
-            "ticker": "KKR",
+            "ticker": "UUP",
             "direction": "mixed",
             "expected_move": "small",
-            "reason": "Legal disputes can create uncertainty and potential costs for KKR, but also signal its aggressive deal-making strategy."
-          },
-          {
-            "ticker": "MCO",
-            "direction": "mixed",
-            "expected_move": "low",
-            "reason": "While not directly involved, the news highlights deal-making activity and potential disputes within the asset management sector, which MCO operates in."
-          },
-          {
-            "ticker": "SPGI",
-            "direction": "mixed",
-            "expected_move": "low",
-            "reason": "Similar to MCO, SPGI's business is indirectly affected by the health and activity of the asset management and financial advisory sectors."
+            "reason": "Citi's forecast, if influential, could lead to short-term adjustments in the US Dollar Index."
           }
         ],
         "scenarios": {
           "base": {
-            "label": "Legal battle proceeds, deal value impacts KKR",
-            "condition": "The lawsuit proceeds through the courts, with potential financial implications for KKR depending on the outcome and Perpetual's ability to pay damages.",
-            "horizon": "next 3-6 months",
+            "label": "Dollar strength continues on Fed hawkishness",
+            "condition": "Citigroup's base case assumes that US inflation remains elevated, leading the Federal Reserve to maintain a hawkish stance on interest rates.",
+            "horizon": "next 1-2 weeks",
             "likelihood": "most_likely",
             "likelihood_pct": 60,
             "tickers": [
               {
-                "ticker": "KKR",
-                "direction": "mixed",
+                "ticker": "UUP",
+                "direction": "benefits",
                 "expected_move": "small",
-                "reason": "Ongoing legal costs and potential settlement/award create uncertainty for KKR's financials."
-              },
-              {
-                "ticker": "MCO",
-                "direction": "mixed",
-                "expected_move": "low",
-                "reason": "Sector-wide sentiment on deal disputes could slightly impact MCO."
+                "reason": "A hawkish Fed typically supports a stronger US Dollar."
               }
             ]
           },
           "upside": {
-            "label": "KKR wins significant damages, boosts reputation",
-            "condition": "KKR wins the lawsuit and is awarded substantial damages, potentially enhancing its reputation for enforcing deal terms.",
-            "horizon": "next 6-12 months",
-            "likelihood": "less_likely",
-            "likelihood_pct": 20,
-            "tickers": [
-              {
-                "ticker": "KKR",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "A favorable legal outcome and financial award could be a positive catalyst for KKR."
-              }
-            ]
-          },
-          "downside": {
-            "label": "KKR loses or settles for less, deal costs mount",
-            "condition": "KKR loses the lawsuit or settles for an amount significantly less than initially sought, incurring legal fees and potentially impacting its deal-making perception.",
-            "horizon": "next 6-12 months",
-            "likelihood": "plausible",
-            "likelihood_pct": 20,
-            "tickers": [
-              {
-                "ticker": "KKR",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "A negative legal outcome or costly settlement would be a drag on KKR's profitability and reputation."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "source_item": {
-        "source": "Investing.com Forex",
-        "title": "Bitcoin rises 6% to $47,580",
-        "link": "https://www.investing.com/news/forex-news/bitcoin-rises-6-to-47580-5101284",
-        "published": "2026-12-22 22:12:25",
-        "summary": ""
-      },
-      "card": {
-        "skip": false,
-        "skip_reason": "",
-        "plain_headline": "Bitcoin Rises Sharply, Nearing $47,600",
-        "what_happened": "The price of Bitcoin experienced a significant increase, rising 6% to trade around $47,580. This surge occurred without a specific immediate catalyst mentioned.",
-        "what_happened_verbose": "Bitcoin, the largest cryptocurrency by market capitalization, saw a notable price appreciation of 6%, reaching approximately $47,580. This upward movement suggests increased buying interest in the digital asset. Such price jumps can be influenced by a variety of factors including broader market sentiment, institutional adoption news, regulatory developments, or technical trading patterns, even if no single driver is immediately apparent.",
-        "theme": "Crypto",
-        "impact": "medium",
-        "affected": [
-          {
-            "ticker": "IBIT",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "As a spot Bitcoin ETF, IBIT's value directly tracks the price of Bitcoin, benefiting from its rise."
-          },
-          {
-            "ticker": "MARA",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "Bitcoin miners like MARA benefit from higher Bitcoin prices as their revenue is directly tied to the value of mined Bitcoin."
-          },
-          {
-            "ticker": "MSTR",
-            "direction": "benefits",
-            "expected_move": "large",
-            "reason": "MicroStrategy (MSTR) holds a significant amount of Bitcoin on its balance sheet, making its stock price act as a leveraged proxy for Bitcoin's movements."
-          },
-          {
-            "ticker": "RIOT",
-            "direction": "benefits",
-            "expected_move": "moderate",
-            "reason": "Similar to MARA, RIOT's profitability and stock performance are positively correlated with the price of Bitcoin."
-          }
-        ],
-        "scenarios": {
-          "base": {
-            "label": "Bitcoin consolidates gains, ETF flows stabilize",
-            "condition": "The recent price surge is followed by a period of consolidation as the market digests the move, with continued steady inflows into Bitcoin ETFs.",
-            "horizon": "next 1-2 weeks",
-            "likelihood": "most_likely",
-            "likelihood_pct": 50,
-            "tickers": [
-              {
-                "ticker": "IBIT",
-                "direction": "benefits",
-                "expected_move": "small",
-                "reason": "Consolidation in Bitcoin price leads to stable performance for IBIT."
-              },
-              {
-                "ticker": "MSTR",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "MSTR's leveraged exposure benefits from continued positive Bitcoin momentum, albeit at a slower pace."
-              }
-            ]
-          },
-          "upside": {
-            "label": "Bitcoin breaks higher on renewed momentum",
-            "condition": "Positive sentiment continues, potentially driven by further institutional adoption or favorable macroeconomic conditions, pushing Bitcoin to new highs.",
+            "label": "Dollar weakens on Fed dovish pivot",
+            "condition": "Citigroup's upside scenario anticipates a faster-than-expected decline in US inflation, prompting the Federal Reserve to signal a more dovish policy.",
             "horizon": "next 1-2 weeks",
             "likelihood": "plausible",
             "likelihood_pct": 30,
             "tickers": [
               {
-                "ticker": "IBIT",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "A sustained rally in Bitcoin would directly benefit IBIT."
-              },
-              {
-                "ticker": "MARA",
-                "direction": "benefits",
-                "expected_move": "moderate",
-                "reason": "Higher Bitcoin prices significantly boost miner revenue and profitability."
-              },
-              {
-                "ticker": "MSTR",
-                "direction": "benefits",
-                "expected_move": "large",
-                "reason": "MSTR's equity acts as a leveraged play on Bitcoin, experiencing amplified gains during rallies."
+                "ticker": "UUP",
+                "direction": "hurts",
+                "expected_move": "small",
+                "reason": "A dovish Fed would likely lead to a weaker US Dollar."
               }
             ]
           },
           "downside": {
-            "label": "Bitcoin retraces gains on profit-taking",
-            "condition": "Profit-taking occurs after the recent rally, or negative news emerges, causing Bitcoin's price to decline.",
+            "label": "Global risk aversion boosts dollar as safe haven",
+            "condition": "Citigroup's downside scenario considers a sudden increase in global geopolitical or economic uncertainty, driving demand for the US Dollar as a safe-haven asset.",
             "horizon": "next 1-2 weeks",
             "likelihood": "less_likely",
-            "likelihood_pct": 20,
+            "likelihood_pct": 10,
             "tickers": [
               {
-                "ticker": "IBIT",
-                "direction": "hurts",
-                "expected_move": "small",
-                "reason": "A decline in Bitcoin price would negatively impact IBIT's value."
-              },
-              {
-                "ticker": "RIOT",
-                "direction": "hurts",
+                "ticker": "UUP",
+                "direction": "benefits",
                 "expected_move": "moderate",
-                "reason": "Falling Bitcoin prices reduce revenue and margins for Bitcoin miners like RIOT."
-              },
-              {
-                "ticker": "MSTR",
-                "direction": "hurts",
-                "expected_move": "large",
-                "reason": "MSTR's stock is highly sensitive to Bitcoin price declines, experiencing amplified losses."
+                "reason": "Increased global risk aversion typically leads to a flight to safety in the US Dollar."
               }
             ]
           }
